@@ -1,9 +1,7 @@
-#### Group Members:
+* **Merve DADAŞ** - Computer Engineering 4th Year & Mathematics 4th Year
 
-* Merve DADAŞ - CENG
+* **Furkan KARADAŞ** - Computer Engineering 4th Year
 
-* Furkan KARADAŞ - CENG
+* **Halil Uğur BAYEZİT** - Electronic and Communication Engineering 4th Year
 
-* Aydın ŞİŞMAN - ECE
-
-* Halil Uğur BAYEZİT - ECE
+* **Aydın ŞİŞMAN** - Electronic and Communication Engineering 4th Year
