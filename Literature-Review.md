@@ -96,7 +96,7 @@ Carl Busso, Zhigang et al. 10-dimensional feature vector has used to dynamic mod
 
 Kah Phooi Seng, Li-Minn Ang et al. have made feature extraction for face with the approach found in the steps that below. A combine of feature extraction techniques has designed using the Bi-directional Principal Component Analysis (BDPCA) and LeastSquare Linear Discriminant Analysis (LSLDA) to extract and discriminate the visual features amongst the six emotion classes. A new data fusion scheme called Optimized Kernel-Laplacian Radial Basis Function (OKL-RBF) neural classification is proposed for the back-end processing in the visual path. Kernel and Laplacian mappings have first used to compute the similarities of the attribute-based and the relation-based (graph) information from the visual features in parallel. The kernels and Laplacians matrices have then optimised and merged to form an optimal Kernel-Laplacian matrix. Together with the mappings and optimized clustering, the radial basis function (RBF) neural network performs the classification. [4]
 
-Egils Avots, Tomasz Sapinski et al. have made that facial images are labelled according to their emotions, before feature extraction and then, trained using Convolutional Neural Network (CNN - AlexNet Architecture).[5] Transfer learning approach is used when training. Transfer learning approach is where a pretrained network is used as a starting point to learn a new task. Then, images are randomly translated in X and Y directions in range of −30 to 30 pixels for ensure that the CNN learns general features. For CNN tuning, according to recommended setup based on MATLAB documentation, most important parameters can be found that are Weight Learn Rate Factor = 20, Bias Learn Rate Factor = 20, Mini Batch Size = 10, Max Epochs = 10, Initial Learn Rate = 1e-4, Validation Frequency = 3, Validation Patience = Inf. [6]
+Egils Avots, Tomasz Sapinski et al. have made that facial images are labelled according to their emotions, before feature extraction and then, trained using Convolutional Neural Network (CNN - AlexNet Architecture) [5]. Transfer learning approach is used when training. Transfer learning approach is where a pretrained network is used as a starting point to learn a new task. Then, images are randomly translated in X and Y directions in range of −30 to 30 pixels for ensure that the CNN learns general features. For CNN tuning, according to recommended setup based on MATLAB documentation, most important parameters can be found that are Weight Learn Rate Factor = 20, Bias Learn Rate Factor = 20, Mini Batch Size = 10, Max Epochs = 10, Initial Learn Rate = 1e-4, Validation Frequency = 3, Validation Patience = Inf. [6]
 
 Wang and Guan et al. used Gabor filter bank of 5 scales and 8 orientations extract high dimensional Gabor coefficients from each facial image. Gabor coefficents are include Local Binary Patterns (LBP) and Local Phase Quantization. From visual features also used Long Short-Term Memory (LTSM) and CNN for video feature extraction. [7]
 
@@ -130,7 +130,7 @@ Carl Busso and Zhigang et al. used support vector machine classifier (SVC) with 
 
 7.Experiment Results
 ---
-In this paper, 6 articles were examined. [2][3][4][5][6][7] Algorithms, preprocessing methods, feature extraction and fusion part, used in audio-visual emotion recognition system are explained in the above sections. In this section, the accuracy rates obtained from that examined articles in shown.
+In this paper, 5 articles were examined. [2][3][4][5][6][7] Algorithms, preprocessing methods, feature extraction and fusion part, used in audio-visual emotion recognition system are explained in the above sections. In this section, the accuracy rates obtained from that examined articles in shown.
 
 | Reference Number |                                  Method                                 |       Database      | Accuracy(%) |
 |:----------------:|:-----------------------------------------------------------------------:|:-------------------:|:-----------:|
@@ -145,7 +145,7 @@ In this paper, 6 articles were examined. [2][3][4][5][6][7] Algorithms, preproce
 8.Conclusion
 ---
 
-In this literature review, more than 7 articles have been reviewed and summarized in sections above. Over the last years, researchers have proposed diversity of methods for audio-visual emotional recognition. While distinguishing human emotions remains a challenging task, error rates have dropped significantly by the reason of progresses in deep learning.
+In this literature review, more than 8 articles have been reviewed and summarized in sections above. Over the last years, researchers have proposed diversity of methods for audio-visual emotional recognition. While distinguishing human emotions remains a challenging task, error rates have dropped significantly by the reason of progresses in deep learning.
 
 References
 ---
