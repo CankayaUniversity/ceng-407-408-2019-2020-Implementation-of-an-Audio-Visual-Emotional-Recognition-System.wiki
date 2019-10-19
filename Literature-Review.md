@@ -130,7 +130,7 @@ Carl Busso and Zhigang et al. used support vector machine classifier (SVC) with 
 
 7.Experiment Results
 ---
-In this paper, 5 articles were examined. [2][3][4][5][6][7] Algorithms, preprocessing methods, feature extraction and fusion part, used in audio-visual emotion recognition system are explained in the above sections. In this section, the accuracy rates obtained from that examined articles in shown.
+In this paper, 5 articles were examined. [2][3][4][6][7] Algorithms, preprocessing methods, feature extraction and fusion part, used in audio-visual emotion recognition system are explained in the above sections. In this section, the accuracy rates obtained from that examined articles in shown.
 
 | Reference Number |                                  Method                                 |       Database      | Accuracy(%) |
 |:----------------:|:-----------------------------------------------------------------------:|:-------------------:|:-----------:|
