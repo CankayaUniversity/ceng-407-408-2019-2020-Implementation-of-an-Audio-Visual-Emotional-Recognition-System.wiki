@@ -106,15 +106,15 @@ Wang and Guan et al. used the Gabor filter bank of 5 scales and 8 orientations e
 5.Fusion
 ---
 
-The data obtained from audio and video files are classified by fusion algorithm. The fusion algorithms of the articles that we reviewed in this section are explained below.
+The data obtained from audio and video files are classified by the fusion algorithm. The fusion algorithms of the articles that we reviewed in this section are explained below.
 
-M. S. Hossain and G. Muhammad proposed ELM-based fusion. The ELM is based on a single hidden layer feed forward network. In this proposed emotion recognition system, they used two ELMs successively for fusion. After the feature extraction is performed, the outputs obtained are given to the input of the ELM. ELM-1 has that the number of hidden layer neuron is 100, and ELM-2 is that 250. The output scores are converted into probabilities using the softmax function and then fed into model training part. [2]
+M. S. Hossain and G. Muhammad proposed ELM-based fusion. The ELM is based on a single hidden layer feed-forward network. In this proposed emotion recognition system, they used two ELMs successively for fusion. After the feature extraction is performed, the outputs obtained are given to the input of the ELM. ELM-1 has that the number of hidden layer neuron is 100, and ELM-2 is that 250. The output scores are converted into probabilities using the softmax function and then fed into the model training part. [2]
 
-There are two approaches for fusion. These approaches are feature-level fusion approaches and score-level fusion approaches. In this study, the score-level approach was preferred. For the audio path, a sliding window is applied to the speech signal. With this window, audio files are processed continuously and emotions are defined. A similar method was applied in the visual path. [4]
+There are two approaches to fusion. These approaches are feature-level fusion approaches and score-level fusion approaches. In this study, the score-level approach was preferred. For the audio path, a sliding window is applied to the speech signal. With this window, audio files are processed continuously and emotions are defined. A similar method was applied in the visual path. [4]
 
 To achieve a single prediction result in the fusion section, Egils et al. made a value of 6 points corresponding to the accuracy they had previously classified from audio and visual. The highest of these possibilities represents the necessary emotional state, the label. Thus, the decision level algorithm is combined. [6]
 
-Zeng et al. proposed employ a Multi-stream Fused Hidden Markov Models (MFHMM) to implement model-level fusion. MFHMM combines bimodal information from audio and visual streams in terms of the maximum entropy principle and the maximum mutual information criterion. [7] 
+Zeng et al. proposed to employ a Multi-stream Fused Hidden Markov Models (MFHMM) to implement model-level fusion. MFHMM combines bimodal information from audio and visual streams in terms of the maximum entropy principle and the maximum mutual information criterion. [7] 
 
 Lin et al. emotion recognition for audio and visual streams are employed an error weighted semi-coupled Hidden Markov Models (HMM). Tripled Hidden Markov Models (THMM) is adopted to perform audio-visual emotion recognition. [8]
 
