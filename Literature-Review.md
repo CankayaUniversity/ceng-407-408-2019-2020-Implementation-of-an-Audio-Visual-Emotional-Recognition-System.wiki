@@ -33,9 +33,9 @@ This paper is organized as follows: we start by evaluating a list of datasets th
 2.Datasets
 ---
 
-In order to accomplish research on audio-visual affect recognition, appropriate databases are needed. A large amount of research in audio-visual emotinal recognition has been conducted with private datasets. However, a few audio-visual videos datasets were made available publicly for the research community in the recent years.
+To accomplish research on audio-visual affect recognition, appropriate databases are needed. A large amount of research in audio-visual emotional recognition has been conducted with private datasets. However, a few audio-visual video datasets were made available publicly for the research community in recent years.
 
-The process to acquire the audio-visual videos follows similar steps for most of the datasets. These are contained synchronous facial recordings of subjects with a frontal stereo camera and a half profile mono camera. The test subjects first watch visual or audio-visual stimulation on a screen in front of them, which are designed to elicit determined emotions and mental states. They answer questions about the visual stimulants [1]. The target emotions that generally intended to elicit are the six basic ones that are happiness, anger, sadness, disgust, fear, surprise. Besides be aimed to elicit several mental states that are confused, thinking, concentrating, interested, and complaining.
+The process to acquire the audio-visual videos follows similar steps for most of the datasets. These are contained synchronous facial recordings of subjects with a frontal stereo camera and a half profile mono camera. The test subjects first watch visual or audio-visual stimulation on a screen in front of them, which are designed to elicit determined emotions and mental states. They answer questions about visual stimulants [1]. The target emotions that generally intended to elicit are the six basic ones that are happiness, anger, sadness, disgust, fear, surprise. Besides be aimed to elicit several mental states that are confused, thinking, concentrating, interested, and complaining.
 
 Table I presents a summary of the most commonly used audio-visual emotion recognition datasets.
 
