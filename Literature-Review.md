@@ -28,7 +28,7 @@ Modern-day security systems rely heavily on bio-informatics, like speech, finger
 
 In this study, a software algorithm will be implemented for extracting emotion-related features from image and speech signals. This is called audio-visual emotional recognition. Audio-visual is electronic media have both a sound and a visual component such as television, online live theatre, and video. Audiovisual signals in education, entertainment sector, academic field, etc. used in places.
 
-This paper is organized as follows: we start by evaluating list of datasets that are available such systems. We then describe the techniques used for each process of the pipeline for training a system: Preprocessing, Feature Extraction, Fusion and Model Training, and finally we summarize the recent progress and potential areas for research.
+This paper is organized as follows: we start by evaluating a list of datasets that are available such systems. We then describe the techniques used for each process of the pipeline for training a system: Preprocessing, Feature Extraction, Fusion and Model Training, and finally we summarize the recent progress and potential areas for research.
 
 2.Datasets
 ---
