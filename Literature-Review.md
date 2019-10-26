@@ -122,11 +122,11 @@ Lin et al. emotion recognition for audio and visual streams are employed an erro
 6.Model Training
 ---
 
-The probability distribution of the outputs of the fusion part is the input to the model. The model is trained according to these data, and provides classification of the video by emotional states. The techniques used in the articles are described are that below.
+The probability distribution of the outputs of the fusion part is the input to the model. The model is trained according to these data and provides a classification of the video by emotional states. The techniques used in the articles are described are that below.
 
-The probability distribution of the outputs of the ELM fusion is the input to the SVM for M. S. Hossain and G. Muhammad proposed system. They tried two kernel for SVM that are Radial Basis Function (RBF) and Polynomial. The RBF kernel has performed better in the experiments. RBF the optimization parameter of the SVM was set to 1 and the kernel parameter was 1.5. [2]
+The probability distribution of the outputs of the ELM fusion is the input to the SVM for M. S. Hossain and G. Muhammad's proposed system. They tried two kernels for SVM that are Radial Basis Function (RBF) and Polynomial. The RBF kernel has performed better in the experiments. RBF the optimization parameter of the SVM was set to 1 and the kernel parameter was 1.5. [2]
 
-Carl Busso and Zhigang et al. used support vector machine classifier (SVC) with 2nd order polynomial kernel functions. Result of this SVC for emotion recognition, seen that SVC better than statistical classifiers. Then used the leave-one-out cross validation for resampling method. [3]
+Carl Busso and Zhigang et al. used a support vector machine classifier (SVC) with 2nd order polynomial kernel functions. Result of this SVC for emotion recognition, seen that SVC better than statistical classifiers. Then used the leave-one-out cross-validation for the resampling method. [3]
 
 7.Experiment Results
 ---
