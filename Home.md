@@ -7,5 +7,6 @@ Audio/Visual Emotional Recognition Wiki Page
 * [Project Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Implementation-of-an-Audio-Visual-Emotional-Recognition-System/wiki/Project-Work-Plan)
 * [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Implementation-of-an-Audio-Visual-Emotional-Recognition-System/wiki/Literature-Review)
 * [Project Web Page](https://furkankaradas.github.io/Emotional-Recognition/)
+* [Software Requirements Specification (SRS)](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Implementation-of-an-Audio-Visual-Emotional-Recognition-System/wiki/Software-Requirements-Specification-(SRS))
 
 
