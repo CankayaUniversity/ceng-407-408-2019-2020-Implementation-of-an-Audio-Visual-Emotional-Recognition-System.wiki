@@ -1,1 +1,1 @@
-![Project Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Implementation-of-an-Audio-Visual-Emotional-Recognition-System/blob/documents/work-plan.PNG)
+![Project Work Plan](https://i.hizliresim.com/AOvnpr.png)
