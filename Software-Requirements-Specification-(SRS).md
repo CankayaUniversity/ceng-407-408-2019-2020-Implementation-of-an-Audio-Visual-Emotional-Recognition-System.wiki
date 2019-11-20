@@ -1,36 +1,36 @@
 Table of Contents
 =====
-1. [Introduction](https://github.com/furkankaradas/Emotional-Recognition/wiki/Software-Requirements-Specification-(SRS)#1introduction)
-   1. [Purpose]()
-   2. [Scope of Project]()
-   3. [Glossary]()
-   4. [References]()
-   5. [Overview of the Document]()
-2. [Overall Description]()
-   1. [Product Perspective]()
-      1. [Development Methodology]()
-   2. [User Characteristics]()
-   3. [Constraints]()
-   4. [Risks]()
-3. [Requirements Specification]()
-   1. [External Interface Requirements]()
-      1. [System Interfaces]()
-      2. [User Interfaces]()
-      3. [Hardware Interfaces]()
-      4. [Software Interfaces]()
-      5. [Communication Interfaces]()
-   2. [Functional Requirements]()
-      1. [Profile Management Use Case]()
-      2. [User Use Case]()
-      3. [Admin Use Case]()
-   3. [Performance Requirements]()
-   4. [Software System Attributes]()
-      1. [Reliability]()
-      2. [Avaiability]()
-      3. [Security]()
-      4. [Maintability]()
-      5. [Ease of Use]()
-4. [References]()
+1. [Introduction](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Implementation-of-an-Audio-Visual-Emotional-Recognition-System/wiki/Software-Requirements-Specification-(SRS)#1introduction)
+   1. [Purpose](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Implementation-of-an-Audio-Visual-Emotional-Recognition-System/wiki/Software-Requirements-Specification-(SRS)#11-purpose)
+   2. [Scope of Project](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Implementation-of-an-Audio-Visual-Emotional-Recognition-System/wiki/Software-Requirements-Specification-(SRS)#12-scope-of-project)
+   3. [Glossary](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Implementation-of-an-Audio-Visual-Emotional-Recognition-System/wiki/Software-Requirements-Specification-(SRS)#13-glossary)
+   4. [References](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Implementation-of-an-Audio-Visual-Emotional-Recognition-System/wiki/Software-Requirements-Specification-(SRS)#14-references)
+   5. [Overview of the Document](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Implementation-of-an-Audio-Visual-Emotional-Recognition-System/wiki/Software-Requirements-Specification-(SRS)#15-overview-of-the-document)
+2. [Overall Description](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Implementation-of-an-Audio-Visual-Emotional-Recognition-System/wiki/Software-Requirements-Specification-(SRS)#2overall-description)
+   1. [Product Perspective](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Implementation-of-an-Audio-Visual-Emotional-Recognition-System/wiki/Software-Requirements-Specification-(SRS)#21-product-perspective)
+      1. [Development Methodology](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Implementation-of-an-Audio-Visual-Emotional-Recognition-System/wiki/Software-Requirements-Specification-(SRS)#211-development-methodology)
+   2. [User Characteristics](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Implementation-of-an-Audio-Visual-Emotional-Recognition-System/wiki/Software-Requirements-Specification-(SRS)#22-user-characteristics)
+   3. [Constraints](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Implementation-of-an-Audio-Visual-Emotional-Recognition-System/wiki/Software-Requirements-Specification-(SRS)#23-constraints)
+   4. [Risks](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Implementation-of-an-Audio-Visual-Emotional-Recognition-System/wiki/Software-Requirements-Specification-(SRS)#24-risks)
+3. [Requirements Specification](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Implementation-of-an-Audio-Visual-Emotional-Recognition-System/wiki/Software-Requirements-Specification-(SRS)#3requirements-specification)
+   1. [External Interface Requirements](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Implementation-of-an-Audio-Visual-Emotional-Recognition-System/wiki/Software-Requirements-Specification-(SRS)#31-external-interface-requirements)
+      1. [System Interfaces](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Implementation-of-an-Audio-Visual-Emotional-Recognition-System/wiki/Software-Requirements-Specification-(SRS)#311-system-interfaces)
+      2. [User Interfaces](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Implementation-of-an-Audio-Visual-Emotional-Recognition-System/wiki/Software-Requirements-Specification-(SRS)#312-user-interfaces)
+      3. [Hardware Interfaces](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Implementation-of-an-Audio-Visual-Emotional-Recognition-System/wiki/Software-Requirements-Specification-(SRS)#313-hardware-interfaces)
+      4. [Software Interfaces](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Implementation-of-an-Audio-Visual-Emotional-Recognition-System/wiki/Software-Requirements-Specification-(SRS)#314-software-interfaces)
+      5. [Communication Interfaces](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Implementation-of-an-Audio-Visual-Emotional-Recognition-System/wiki/Software-Requirements-Specification-(SRS)#315-communication-interfaces)
+   2. [Functional Requirements](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Implementation-of-an-Audio-Visual-Emotional-Recognition-System/wiki/Software-Requirements-Specification-(SRS)#32-functional-requirements)
+      1. [Profile Management Use Case](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Implementation-of-an-Audio-Visual-Emotional-Recognition-System/wiki/Software-Requirements-Specification-(SRS)#321-profile-management-use-case)
+      2. [User Use Case](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Implementation-of-an-Audio-Visual-Emotional-Recognition-System/wiki/Software-Requirements-Specification-(SRS)#322-user-use-case)
+      3. [Admin Use Case](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Implementation-of-an-Audio-Visual-Emotional-Recognition-System/wiki/Software-Requirements-Specification-(SRS)#323-admin-use-case)
+   3. [Performance Requirements](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Implementation-of-an-Audio-Visual-Emotional-Recognition-System/wiki/Software-Requirements-Specification-(SRS)#33-performance-requirements)
+   4. [Software System Attributes](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Implementation-of-an-Audio-Visual-Emotional-Recognition-System/wiki/Software-Requirements-Specification-(SRS)#34-software-system-attributes)
+      1. [Reliability](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Implementation-of-an-Audio-Visual-Emotional-Recognition-System/wiki/Software-Requirements-Specification-(SRS)#341-reliability)
+      2. [Avaiability](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Implementation-of-an-Audio-Visual-Emotional-Recognition-System/wiki/Software-Requirements-Specification-(SRS)#342-availability)
+      3. [Security](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Implementation-of-an-Audio-Visual-Emotional-Recognition-System/wiki/Software-Requirements-Specification-(SRS)#343-security)
+      4. [Maintability](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Implementation-of-an-Audio-Visual-Emotional-Recognition-System/wiki/Software-Requirements-Specification-(SRS)#344-maintainability)
+      5. [Ease of Use](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Implementation-of-an-Audio-Visual-Emotional-Recognition-System/wiki/Software-Requirements-Specification-(SRS)#345-ease-of-use)
+4. [References](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Implementation-of-an-Audio-Visual-Emotional-Recognition-System/wiki/Software-Requirements-Specification-(SRS)#4references)
 ***
 
 List of Figures
@@ -76,7 +76,7 @@ There are two actors in the system which are user and admin. First actor is user
 |:----:|----------|
 |   SRS   |Software Requirements Specifications      |
 |   Admin    | Person who manage the system         |
-| User     | Person who can recognize emotion        |
+| User     | Person who wants to know the situation of emeotion        |
 |    Mp4    | A file format created by the Moving Picture Experts Group (MPEG) as a multimedia container format designed to store audiovisual data  [2]  |
 |    Waw     | A file format for speech  |
 |  Jpeg      | Joint Photographic Experts Group. It’s a standard image format for containing lossy and compressed image data. [3]|
