@@ -289,11 +289,11 @@ Since the developed application is a user-oriented project, it should provide si
 
 4.References
 ===
-[2] What is Mp4?, 2019. [Online]. Available: https://www.techopedia.com/definition/10713/mp4 . [Accessed 21 November 2019]
+[2] What is Mp4?, 2019. [Online]. Available: https://www.techopedia.com/definition/10713/mp4 [Accessed 21 November 2019]
 
-[3] What is a Jpeg File?, 2019. [Online]. Available: https://www.paintshoppro.com/en/pages/jpeg-file/ . [Accessed 21 November 2019]
+[3] What is a Jpeg File?, 2019. [Online]. Available: https://www.paintshoppro.com/en/pages/jpeg-file/ [Accessed 21 November 2019]
 
-[4] What is a Png File?, 2019. [Online]. Available: https://www.paintshoppro.com/en/pages/png-file/ . [Accessed 21 November 2019]
+[4] What is a Png File?, 2019. [Online]. Available: https://www.paintshoppro.com/en/pages/png-file/ [Accessed 21 November 2019]
 
-[5] What is Scrum?, 2019. [Online]. Available: https://www.scrum.org/resources/what-is-scrum . [Accessed 21 November 2019]
+[5] What is Scrum?, 2019. [Online]. Available: https://www.scrum.org/resources/what-is-scrum [Accessed 21 November 2019]
 
