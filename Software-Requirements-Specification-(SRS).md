@@ -77,7 +77,7 @@ There are two actors in the system which are user and admin. First actor is user
 |   SRS   |Software Requirements Specifications      |
 |   Admin    | Person who manage the system         |
 | User     | Person who wants to know the situation of emeotion        |
-|    Mp4    | A file format created by the Moving Picture Experts Group (MPEG) as a multimedia container format designed to store audiovisual data  [2]  |
+|    Mp4    | A file format created by the Moving Picture Experts Group (MPEG) as a multimedia container format designed to store audio-visual data  [2]  |
 |    Waw     | A file format for speech  |
 |  Jpeg      | Joint Photographic Experts Group. It’s a standard image format for containing lossy and compressed image data. [3]|
 |   Png  | Portable Graphics Format. It is the most frequently used uncompressed raster image format on the internet.        [4]|
