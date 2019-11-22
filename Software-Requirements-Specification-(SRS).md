@@ -57,13 +57,10 @@ FIGURE I - Project Overview
 
 This document includes detailed information about the requirements of the project. It also identifies the function and non-functional requirements with a use case diagram. All in all, this document is used for how users or admin interact with the system and understand how the mechanism works without any problems.
 
-Besides, this document is written at a level that can be understood when read by an engineer who has been involved in any project not have to be a computer engineer.
-
-
 1.2 Scope of Project
 ---
 
-Modern day security systems rely heavily on bio-informatics, like as speech, fingerprint, facial images and so on. Besides, determination of a user’s emotional state with facial and voice analysis plays a fundamental part in man-machine interaction (MMI) systems, since it employs non-verbal cues to estimate the user’s emotional state.
+Modern day security systems rely heavily on bio-informatics, like as speech, fingerprint, facial images and so on. Besides, determination of a user’s emotional state with facial and voice analysis plays a fundamental part in human-machine interaction (HMI) systems, since it employs non-verbal cues to estimate the user’s emotional state.
 
 This software system will be perform emotion recognition from audio, video and audio-visual video. With the easy-to-use user-interface of the system, the user can either record instant video/real time or upload an existing video to the system and perform emotion recognition. This system allows big corporate companies to measure customer satisfaction and perform the necessary analysis. There must be an admin in the background that manages the system. The admin has job descriptions that are separate from the user. Section 3.2 is described in detail.
 
@@ -127,7 +124,7 @@ For the software to run stable, the inputs must provide certain conditions. Thes
 * Video quality,
 * Instant video capture quality,
 * No shadow in video files,
-* No background noises,
+* No background noises in image, speech and video file,
 * Face should be visible,
 * No hoarse voice.
 
