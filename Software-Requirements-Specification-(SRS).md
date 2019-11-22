@@ -203,7 +203,7 @@ Figure II shows profile management use case diagram. When user and admin first e
 * Delete
 
 #### Diagram:
-![image](https://i.hizliresim.com/9YzB2Q.png)
+![image](https://i.hizliresim.com/r0za01.png)
 FIGURE III - User Use Case
 
 #### Brief Description:
@@ -219,7 +219,7 @@ After file type is selected, the system will start recording.
 
 2. If user selects Upload Content, the system will wait for you to upload files from your computer. Also, it accepts some format (mp4, png/jpeg, waw).
 3. After user have uploaded or recorded content, optionally can enter, view, delete or edit content's information.
-4. If user selects Get Result; after user have uploaded or recorded content, the system will give you the result as a numeric value.
+4. Get Result; after user have uploaded or recorded content, the system will give you the result as an emotion.
 
 
 ### 3.2.3 Admin Use Case
