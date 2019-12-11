@@ -118,7 +118,6 @@ Our problem in this project is to emotions and their definitions. We want to def
 This software will communicate with Python to run image, audio and audio-visual processing functions, and the software will be developed with the Python language. The software will also update itself periodically to ensure high accuracy for optimal performance.
 The target platform will be Microsoft Windows, Linux and macOS and JetBrains PyCharm will be the development environment.
 
-**kontrol edilmeli**
 
 
 2.3 Architecture Design
