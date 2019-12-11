@@ -59,7 +59,7 @@ Figure IX -  System Overview
 The purpose of this Software Design Document (SDD) is explaining the system which is called audio-visual emotional recognition. [1] This system goal to provide recognition of emotions from an image, speech, and video. 
 
 ![Emotion Recognition Diagram](https://i.hizliresim.com/zGZbJg.png)
-FIGURE I - Project Overview
+Figure I - Project Overview
 
 The aim of our project is to measure customer satisfaction by identifying feelings in any corporate or non-corporate company. It also provides some specific analysis results and leads to ideas that can move the company forward.
 
@@ -132,7 +132,7 @@ In Gantt chart shown in Figure II, represents working phases and durations of ou
 
 ![Project Plan](https://i.hizliresim.com/6Dzl2k.jpg)
 
-Figure II- Project Work Plan
+Figure II - Project Work Plan
 
 * ### Class Diagram
 
@@ -152,7 +152,7 @@ Figure VI - Admin Activity Diagram
 
 ![image](https://i.hizliresim.com/VQ1Zmn.png)
 
-Figure - VII - Database Diagram
+Figure VII - Database Diagram
 
 2.3.2 Architecture Design of a Audio-Visual Emotional Recognition
 ---
@@ -197,11 +197,11 @@ After file type is selected, the system will start recording.
 
 ![Project Components](http://i.hizliresim.com/r0bLga.png)
 
-FIGURE-VIII - Project Components
+Figure VIII - Project Components
 
 3.1 External Interface Requirements
 ---
-All systems of the project are shown in the block diagram in the Figure-VIII. 
+All systems of the project are shown in the block diagram in the Figure VIII. 
 ### 3.1.1 Project Components
 
 
