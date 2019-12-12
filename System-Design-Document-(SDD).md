@@ -162,7 +162,7 @@ Summary: When user and admin first entered within the system, they come across t
 
 **Initial Step by Step Description:**
 Users and admin must login the system.
-If the username and password is invalid that should re-login.
+If the username and password are invalid that should re-login.
 Admin and user can exit from the system.
 
 *  ###  Admin Menu
@@ -181,14 +181,14 @@ Summary: User is able to use the following function: Record Content, Upload Cont
 
 **Initial Step by Step Description:**
 1. If user selects Record Content, asks the user what kind of video/image/sound file to save.
-     1. If user selects video, the system will be activate camera and microphone.
-     1. If user selects image, the system will be activate just camera.
-     1. If user selects sound, the system will be activate just microphone.
+     1. If user selects video, the system will be activated camera and microphone.
+     1. If user selects image, the system will be activated just camera.
+     1. If user selects sound, the system will be activated just microphone.
 After file type is selected, the system will start recording.
 
 2. If user selects Upload Content, the system will wait for you to upload files from your computer. Also, it accepts some format (mp4, png/jpeg, waw).
-3. After user have uploaded or recorded content, optionally can enter, view, delete or edit content's information.
-4. If user selects Get Result; after user have uploaded or recorded content, the system will give you the result as a emotion's value.
+3. After user has uploaded or recorded content, optionally can enter, view, delete or edit content's information.
+4. If user selects Get Result; after user has uploaded or recorded content, the system will give you the result as an emotion.
 
 ***
 
@@ -201,18 +201,18 @@ Figure VIII - Project Components
 
 3.1 External Interface Requirements
 ---
-All systems of the project are shown in the block diagram in the Figure VIII. 
+All systems of the project are shown in the block diagram in Figure VIII. 
 ### 3.1.1 Project Components
 
 
 ### 3.1.2 GUI Design
 
-GUI is designed to allow users and administrators to easily use the audio-visual emotional recognition software developed. GUI consists of three main headings. These headings are Main Menu, About, Exit. There are 2 sub-titles in the Main Menu. These sub-titles, Sign Up and Login. The user or administrator can easily register and use the system. The user and administrator have different uses. The user can upload audio, image, and video and learn the emotion from these files. The administrator has access to all attached files as well as all of these. About title contains information about the software and gui. The exit title is used to exit the gui.
+GUI is designed to allow users and administrators to easily use the audio-visual emotional recognition software developed. GUI consists of three main headings. These headings are Main Menu, About, Exit. There are 2 sub-titles in the Main Menu. These sub-titles, Sign Up and Login. The user or administrator can easily register and use the system. The user and administrator have different uses. The user can upload audio, image, and video and learn the emotion from these files. The administrator has access to all attached files as well as all of these. About title contains information about the software and GUI. The exit title is used to exit the GUI.
 
 
 4.Detection
 ===
-In this project, audio and video acquisition technique was used to create Audio-Visual emotion recognition. First, as shown in the Figure IX, the audio and video data from the video is preprocessed separately. Then the data from both the image and the speech goes through feature extraction. The features obtained as a result of this process are given to the fusion algorithm. The data from the Fusion algorithm shows us the emotion after the model training we selected.
+In this project, audio and video acquisition technique was used to create Audio-Visual emotion recognition. First, as shown in Figure IX, the audio and video data from the video are preprocessed separately. Then the data from both the image and the speech goes through feature extraction. The features obtained as a result of this process are given to the fusion algorithm. The data from the Fusion algorithm shows us the emotion after the model training we selected.
 
 ![image](http://i.hizliresim.com/r0bBzz.png)
 
