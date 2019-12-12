@@ -56,7 +56,7 @@ Figure IX -  System Overview
 ====
 1.1 Purpose
 ---
-The purpose of this Software Design Document (SDD) is explaining the system which is called audio-visual emotional recognition. [1] This system goal to provide recognition of emotions from an image, speech, and video. 
+The purpose of this Software Design Document (SDD) is explaining the system which is called audio-visual emotional recognition. This system goal to provide recognition of emotions from an image, speech, and video. 
 
 ![Emotion Recognition Diagram](https://i.hizliresim.com/zGZbJg.png)
 Figure I - Project Overview
