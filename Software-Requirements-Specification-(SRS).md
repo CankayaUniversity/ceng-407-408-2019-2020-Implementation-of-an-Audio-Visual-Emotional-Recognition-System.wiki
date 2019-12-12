@@ -237,10 +237,10 @@ After file type is selected, the system will start recording.
 
 #### Diagram:
 ![Admin Use Case](https://i.hizliresim.com/XbGrQ3.png)
-FIGURE VI - Admin Use Case
+FIGURE IV - Admin Use Case
 
 #### Brief Description:
-The admin is authorized to intervene in the system. Figure VI is admin use case diagram that explains admin's privileges.
+The admin is authorized to intervene in the system. Figure IV is admin use case diagram that explains admin's privileges.
 #### Initial Step by Step Description:
 1. Admin can see all uploaded or recorded content in the system.
 2. Admin can train or test the system using these contents.
