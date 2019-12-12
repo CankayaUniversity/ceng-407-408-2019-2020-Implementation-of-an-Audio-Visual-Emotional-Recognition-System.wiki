@@ -89,7 +89,7 @@ A software program will be designed and developed for an Audio-Visual Emotional 
 
 1.4 References
 ---
-[[1] IEEE Standard for Information Technology - Systems Design - Software Design Document](http://cengproject.cankaya.edu.tr/wp-content/uploads/sites/10/2017/12/SDD-ieee-1016-2009.pdf)
+[[1] IEEE. "IEEE Std 1016-2009 IEEE Standard for Information Technology-System Design-Software Design Descriptions". IEEE Computer Society. July, 20 2009.](http://cengproject.cankaya.edu.tr/wp-content/uploads/sites/10/2017/12/SDD-ieee-1016-2009.pdf)
  
 
 
