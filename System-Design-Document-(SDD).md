@@ -136,7 +136,7 @@ Figure II - Project Work Plan
 
 * ### Class Diagram
 
-![Class Diagram](https://i.hizliresim.com/vaBQED.png)
+![Class Diagram](https://i.hizliresim.com/qAzG5W.png)
 
 Figure III - Class Diagram
 
