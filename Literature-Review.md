@@ -19,25 +19,24 @@ Contents of Literature Review
 Abstract
 ---
 
-The area of Audio-Visual Emotional Recognition has been extensively researched in the last decades but stays an open research problem. The objective of audio-visual recognition systems will be able to receive and process not only a human voice but also his/her face image in the form of recorded signals and will present information about the emotional state as an output. Many developments have been proposed in the literature, most particularly the application of Deep Learning methods to learn feature representations from videos. In this paper, this study aims to summarize the computer science research literature that relates to implementations of audio-visual emotional recognition system and we survey the broad computer science literature to assess how this area has been studied from a technological perspective.
+The area of Audio-Visual Emotional Recognition has been extensively researched in the last decades but stays an open research problem. The objective of audio-visual recognition systems will be able to receive and process not only a human voice but also his/her face image in the form of recorded signals and will present information about the emotional state as an output. Many developments have been proposed in the literature, most particularly the application of Deep Learning methods to learn feature representations from videos. In this paper, this study aims to summarize the computer science research literature that relates to implementations of audio-visual emotional recognition system and we survey the broad computer science literature to assess how this area has been studied from a technological perspective. 
 
 1.Introduction
 ---
 
-Modern-day security systems rely heavily on bio-informatics, like speech, fingerprint, facial images and so on. Besides, the determination of a user’s emotional state with facial and voice analysis plays a fundamental part in man-machine interaction (MMI) systems, since it employs non-verbal cues to estimate the user’s emotional state. Therefore, recognizing human emotion has been an attractive task for data scientists. On the other hand, there are many challenges in emotional data evaluation such as the collection of proper datasets, the definition of several emotions to recognize, the selection of the labeled data, etc. Due to the many challenging tasks under evaluation, MMI systems that utilize multimodal information about their users' current emotional state are the interest of the computer vision and artificial intelligence communities.
+Modern-day security systems rely heavily on bioinformatics, like speech, fingerprint, facial images and so on. Besides, determining the emotional state of the human by facial andspeechanalysis has an important placein human machine interaction(HMI) systems. Features that the human eye and ear cannot detect can contain importantcues for emotion detection.The use of emotion recognition has various intelligent systemsthat, customer satisfaction, online/traditional education, forensic offenders and so on. Therefore, recognizing human emotion has been an attractive task for data scientists. On the other hand, there are many challenges in emotional data evaluation such as a collection of proper datasets, definition of severalemotions to recognize, selection of the labeled data, etc. Due to the many challenging tasks under evaluation, HMI systems that are use multimodalknowledge and includecomputer vision and artificial intelligence technologies. 
 
-In this study, a software algorithm will be implemented for extracting emotion-related features from image and speech signals. This is called audio-visual emotional recognition. Audio-visual is electronic media have both a sound and a visual component such as television, online live theatre, and video. Audiovisual signals in education, entertainment sector, academic field, etc. used in places.
-
-This paper is organized as follows: we start by evaluating a list of datasets that are available such systems. We then describe the techniques used for each process of the pipeline for training a system: Preprocessing, Feature Extraction, Fusion and Model Training, and finally we summarize the recent progress and potential areas for research.
 
 2.Datasets
 ---
 
-To accomplish research on audio-visual affect recognition, appropriate databases are needed. A large amount of research in audio-visual emotional recognition has been conducted with private datasets. However, a few audio-visual video datasets were made available publicly for the research community in recent years.
+To accomplish research on audio-visual affect recognition, appropriate datasets are needed. A large amount of research in audio-visual emotional recognition has been conducted with private datasets. However, a few audio-visual video datasets were made available publicly for the research community in recent years.  
 
-The process to acquire the audio-visual videos follows similar steps for most of the datasets. These are contained synchronous facial recordings of subjects with a frontal stereo camera and a half profile mono camera. The test subjects first watch visual or audio-visual stimulation on a screen in front of them, which are designed to elicit determined emotions and mental states. They answer questions about visual stimulants [1]. The target emotions that generally intended to elicit are the six basic ones that are happiness, anger, sadness, disgust, fear, surprise. Besides be aimed to elicit several mental states that are confused, thinking, concentrating, interested, and complaining.
+The process to acquire the audio-visual videos follows similar steps for most of the datasets. These are contained synchronous facial recordings of subjects with a frontal stereo camera and a half profile mono camera [1]. The target emotions that generally intended to elicit are the six basic ones that are anger, sadness, happiness, disgust, surprise, fear. Besides be aimed to elicit several mental states that are confused, thinking, concentrating, interested, and complaining.  
 
-Table I presents a summary of the most commonly used audio-visual emotion recognition datasets.
+Table I presents a summary of the most used audio-visual emotion recognition datasets.  
+
+ 
 
 | Dataset Name | Number of Subjects (Male/Female) | Age Range |                                    Emotions                                   | Number of Video Clips | Language(s)
 |:------------:|:--------------------------------:|:---------:|:-----------------------------------------------------------------------------:|:---------------------:|:-------------------:|
@@ -53,84 +52,83 @@ Table I presents a summary of the most commonly used audio-visual emotion recogn
 
 3.Preprocessing
 ---
-The preprocessing process, which is important in many problems, has an important place in the detection of emotion recognition from audio-visual. In many studies that audio-visual emotional recognition is seen that visual preprocessing and audio preprocessing are examined as two separate cases. The main preprocessing techniques at the end of the research are as follows.
+The preprocessing process, which is important in many problems, has an important place in the detection of emotion recognition from audio-visual. In many studies that audio-visual emotional recognition is seen that visual preprocessing and audio preprocessing are examined as two separate cases. The main preprocessing techniques at the end of the research are as follows.  
 
 **3.1 Audio Preprocessing**
 
-Mel spectrogram is used to be obtained in the preprocessing part of the audio part. The signals are divided into 40 milliseconds. The dividing frames are multiplied by the hamming window. A fast Fourier transform is applied. Then, a 25 bandpass filter is applied and the center frequencies of the filters are distributed on a mel scale. The logarithm function is applied to the filter outputs to suppress the dynamic range. Previous outputs are arranged to generate the mel spectrogram of the signal. [2]
+Mel spectrogram is used to be obtained in the preprocessing part of the audio part. The signals are divided into 40 milliseconds. The dividing frames are multiplied by the hamming window. A fast Fourier transform is applied. Then, a 25 bandpass filter is applied, and  MEL scale. Then, logarithm function is applied to the filter outputs to suppress the dynamic range. Previous outputs are arranged to generate the MEL spectrogram of the signal [2].  
 
-Audio signals are preprocessed to reduce background noise. Voice Activity Detector Technique is used for this process. The VAD technique uses the short-time energy (STE) and short-time zero-crossing rate (STZCR) features, and these steps follow that the speech signal x(m) in the time domain is divided into n number of frames, and the STZCR is calculated from the weighted average from the number of times the speech signal changes sign within a time window, and then STE and STZCR are compared to determine whether the signal is present and finally the unwanted signals are discarded from the frames to be processed for feature extraction. [4]
+Audio signals are preprocessed to reduce background noise. Voice Activity Detector Technique is used. Short-time zerocrossing rate (STZCR)  and short-time energy (STE)  features, and these steps follow that the speech signal x(m) in the time domain is divided into n frames, and the STZCR is calculated with the weighted average. After that, STZCR and STE are compared to determine whether the signal is present and finally the unwanted signals are discarded from the frames to be processed for feature extraction [4].  
 
 **3.2 Visual Preprocessing**
 
-The visual part consists of videos. The process to obtain the visual preprocessing methods follows similar steps. All videos in the dataset are generally divided into the same number of frames. Algorithms for frame selection are applied. The face region in the frame is cropped. After this processing steps that frame is converted grayscale and then the frame is resized. Thus, preprocessing is performed for the visual part. The following are some of the algorithms and methods used in the preprocessing process.
+The visual part consists of videos. The process to obtain the visual preprocessing methods follows similar steps. All videos in the dataset are generally divided into the same number of frames. Algorithms for frame selection are applied. The face region in the frame is cropped. After this processing steps that frame is converted grayscale and then the frame is resized. Thus, preprocessing is performed for the visual part. The following are some of the algorithms and methods used in the preprocessing process.  
 
-The video is divided into a certain number of frames, the histogram of each frame is calculated and then, the chi-square distance is used to find the difference between consecutive frames. Before the histograms are calculated, the face region in the data set is crop using the viola face recognition algorithm. If the face doesn't found in frame, this frame is ignored and continues the next frame. After the keyframe is selected, the frame is converted grayscale. The mean normalization, LBP and IDP also calculated per the keyframe and are selected keyframe. Thus, the frames to be used for feature extraction are determined. [2]
+The video is divided a certain number of frames, the histogram of each frame is calculated and then, the chi-square distance is used to find the difference between consecutive frames. Before the histograms are calculated, and face region in the data set is crop using the viola face recognition algorithm. If the face doesn't find in frame, this frame is ignored and continues the next frame. After the keyframe is selected, the frame is converted grayscale. The mean normalization, LBP and IDP also calculated per the keyframe and are selected keyframe. Thus, the frames to be used for feature extraction are determined [2].  
 
-Face detection and localization are should be performed before image processing to remove the facial region and remove unwanted background information. Viola-Jones (VJ) algorithm was used for this process. [4]
+Face detection and localization are should be performed before image processing to remove unwanted background information. Viola-Jones (VJ) algorithm was proposed for this process from Kah Phooi Seng, et al. [4].  
 
-Egils Avots, Tomasz Sapinski et al. preprocessing part, the video is divided into frames for visual-based features, that the purpose in doing so select mainframes from a video. When select mainframes, it is used numerical frame difference that is said as the sum of the absolute difference between pixels. An image pair supplies a score of similarity for frames. The system averages the difference values for the last 10 processed frames.  If the new frame has a different value that is less than average 1.5, the frame is skipped. This operation is made to skip frames automatically. The Viola-Jones Algorithm is applied to cut the face area, from the main selected mainframes. [6]
-
+Egils Avots, Tomasz Sapinski et al. preprocessing part, the video is divided into frames for visualbased features, that the purpose in doing so select mainframes from a video. When select mainframes, it is used difference of frame that is said as the sum of the difference between pixels. A pair of images provides the similarity ratio for frames.. The system averages the difference for the last 10 frames. If the new frame has a different value that is smaller than average 1.5, the frame is skipped. This operation is made to skip frames automatically. The Viola-Jones Algorithm is applied to cut the face area, from the main selected mainframes [6].  
 
 
 4.Feature Extraction
 ---
 
-Audio-visual emotional recognition has been studied from many perspectives, yielding multiple alternatives for feature extraction. It is examined in two groups that are audio preprocessing and visual preprocessing as that below.
+Audio-visual emotional recognition has been studied from many perspectives, yielding multiple alternatives for feature extraction. It is examined in two groups that are audio preprocessing and visual preprocessing as that below.  
 
 **4.1 Audio Part**
 
-M. S. Hossain and G. Muhammad proposed a 2D CNN architecture for speech signals. There are four convolution layers and three pooling layers. The last layer is a fully connected neural network with two hidden layers. A softmax function is applied to the output of the fully-connected layer. The output of the softmax is then fed into the fusion part. [2]
+M. S. Hossain and G. Muhammad proposed a 2D CNN architecture. They proposed 4 convolution layers and 3 pooling layers. Then, last layer is a fully connected neural network with two hidden layers. After that, they applied A SoftMax function the output. The output of the SoftMax is then fed into the fusion part [2].  
 
-Carl Busso, Zhigang et al. proposed a Maximum Likelihood Bayes classifier (MLB), Kernel Regression (KR) and K-nearest neighbors (KNN) for feature extraction. Mel-frequency cepstral coefficients (MFCC) were used to train the Hidden Markov Model (HMM). Recognized the four emotions, and six archetypal emotion classifications of power coefficients used 12 mel-based speech signals to train the Markov model. [3]
+Carl Busso, Zhigang et al. proposed a Maximum Likelihood Bayes classifier (MLB), K-nearest neighboorhood (KNN) and Kernel Regression (KR) for feature extraction. MFCC were used to train the Hidden Markov Model (HMM). They proposed, recognized the four emotions, and six archetypal emotion classifications of power coefficients used 12 MEL-based train the Markov model [3].  
 
-Egils Avots, Tomasz Sapinski et al. when extracting the feature of the audio part, focuses on the non-linguistic properties of the audio signal. Then, they have extracted Mel-frequency cepstral coefficients (MFCCs), which are calculated for a 400 ms sliding window with a step size of 200 ms. Thus, the property vector has obtained. One feature vector consists of 34 parameters, the first 21 represent the global audio features and the remaining 13 coefficients represent the local MFCC. For MFCC feature extraction, there are used parameters that are preemphasis coefficient 0.97, 20 filter bank channels, 13 cepstral coefficients, 300 Hz lower frequency limit and 3700 Hz upper-frequency limit. [6]
+Egils Avots, Tomasz Sapinski et al. when extracting the feature of the audio part, centers on the non-linguistic properties of the audio signal. Then, they have extracted MFCCs, which are calculated for a 400-millisecond moving window with a step size of 200 millisecond. Thus, the property vector has obtained. For MFCC, there are used parameters that are pre emphasis 20 filter bank channels, coefficient 0.97, 13 cepstral coefficients, 3700 Hertz upper-frequency limit, and 300 Hertz lower frequency limit [6].  
 
-Wang and Guan et al. proposed employ pitch, intensity, and the first 13 MFCC features on audio feature extraction tasks. Mel-frequency Cepstral Coefficient (MFCC) is the most well-known spectral features since it is used to model the human auditory perception system. MFCC contains sound quality features that are formulas, spectral energy distribution, harmonics-noise ratio and so on. [7]
+Wang and Guan et al. proposed employ  intensity, pitch, and the first 13 MFCC features on audio feature extraction.  [7].  
 
 **4.2 Visual Part**
 
-M. S. Hossain and G. Muhammad proposed a 3D CNN architecture for video signals. There are eight convolution layers and five max-pooling layers. In the end, there are two fully-connected layers. A softmax layer follows the fully-connected layers. The stride of the filters is one. The input to the model is 16 keyframes (RGB) resized to 227 × 227. The output of the softmax is then fed into the fusion part. [2]
+M. S. Hossain and G. Muhammad proposed a 3D CNN architecture for video signals. They used 8 convolution layers, 5 pooling layers and, 2 fully connected layers. A softmax layer follows the fully connected layers and also include one filters. The given input to the model is 16 keyframes as an RGB color and then resized to 227 × 227. Output of the softmax is then fed into the fusion part [2].  
 
-Carl Busso, Zhigang et al. 10-dimensional feature vector has used to dynamic model HMM and then during feature extraction has split the data into five blocks that are the forehead, eyebrow, low eye, right cheek and left cheek area. Then defined a local source of coordinates for each frame. Then provided these by reducing spatial data collected from markers in each frame of the video to a 4-dimensional property vector per sentence. [3]
+Carl Busso, Zhigang et al. 10-dimensional feature vector has used to dynamic model HMM and then during feature extraction has split the data into five blocks that are the eyebrow, forehead, low eye, left cheek and right cheek area. Then defined a local source of coordinates for each frame. Then provided these by reducing data collected on each frame of the video to a 4-D property vector [3].  
 
-Kah Phooi Seng, Li-Minn Ang, et al. have made feature extraction for a face with the approach found in the steps below. A combination of feature extraction techniques has designed using the Bi-directional Principal Component Analysis (BDPCA) and LeastSquare Linear Discriminant Analysis (LSLDA) to extract and discriminate the visual features amongst the six emotion classes. A new data fusion scheme called Optimized Kernel-Laplacian Radial Basis Function (OKL-RBF) neural classification is proposed for the back-end processing in the visual path. Kernel and Laplacian mappings have first used to compute the similarities of the attribute-based and the relation-based (graph) information from the visual features in parallel. The kernels and Laplacians matrices have then optimized and merged to form an optimal Kernel-Laplacian matrix. Together with the mappings and optimized clustering, the radial basis function (RBF) neural network performs the classification. [4]
+Li-Minn Ang, Kah Phooi Seng et al. have proposed made feature extraction for a face with the approach found in the steps below. A feature extraction techniques have used Bi-directional Principal Component Analysis (BDPCA) and Least Square Linear Discriminant Analysis (LSLDA) to differentiate and extract the visual features among 6 emotion classes [4].  
 
-Egils Avots, Tomasz Sapinski, et al. have made that facial images are labeled according to their emotions, before feature extraction and then, trained using Convolutional Neural Network (CNN - AlexNet Architecture) [5]. The transfer learning approach is used when training. The transfer learning approach is where a pre-trained network is used as a starting point to learn a new task. Then, images are randomly translated in X and Y directions in the range of −30 to 30 pixels to ensuring that CNN learns general features. For CNN tuning, according to recommended setup based on MATLAB documentation, most important parameters can be found that are Weight Learn Rate Factor = 20, Bias Learn Rate Factor = 20, Mini Batch Size = 10, Max Epochs = 10, Initial Learn Rate = 1e-4, Validation Frequency = 3, Validation Patience = Inf. [6]
+Egils Avots, Tomasz Sapinski, et al. have made that tagging facial images according to emotions before feature extraction and then, trained using Convolutional Neural Network (CNN - AlexNet Architecture) [5]. The transfer learning approach is used when training. Then, images are randomly transformed in X and Y directions in the range of -30 to 30 pixels to ensuring that CNN learns general features. For CNN hyper tuning, most significant parameters can be found that are Bias Learn Rate Factor is 20, Weight Learn Rate Factor is 20, Mini Batch is that 10 Initial Learn Rate is 1e-4, Max Epochs is 10, Validation Patience is Inf and, Validation Frequency is 3 [6]. 
 
-Wang and Guan et al. used the Gabor filter bank of 5 scales and 8 orientations extract high dimensional Gabor coefficients from each facial image. Gabor coefficients are included in Local Binary Patterns (LBP) and Local Phase Quantization. From visual features also used Long Short-Term Memory (LTSM) and CNN for video feature extraction. [7]
+ 
 
-
+Wang and Guan et al. used the Gabor filter bank of 8 orientations and 5 scales, and obtain Gabor coefficients for each facial image. Gabor coefficients are included in Local Binary Patterns (LBP) and Local Phase Quantization. From visual features also used Long ShortTerm Memory (LTSM) and CNN for video feature extraction [7]. 
 
 
 5.Fusion
 ---
 
-The data obtained from audio and video files are classified by the fusion algorithm. The fusion algorithms of the articles that we reviewed in this section are explained below.
+The data obtained from audio and video files are classified by the fusion algorithm. The fusion algorithms of the articles that we reviewed in this section are explained below.  
 
-M. S. Hossain and G. Muhammad proposed ELM-based fusion. The ELM is based on a single hidden layer feed-forward network. In this proposed emotion recognition system, they used two ELMs successively for fusion. After the feature extraction is performed, the outputs obtained are given to the input of the ELM. ELM-1 has that the number of hidden layer neuron is 100, and ELM-2 is that 250. The output scores are converted into probabilities using the softmax function and then fed into the model training part. [2]
+M. S. Hossain and G. Muhammad have proposed ELM model for fusion. The ELM has a feed-forward network, and single hidden layer. In this proposed system, they used two ELM's. After feature extraction has implemented, the outputs have obtained are given to the input of the ELM. ELM-1 has 100 neurons, ELM-2 is that 250. The outputs have using the softmax function and then, fed into the model training part [2].  
 
-There are two approaches to fusion. These approaches are feature-level fusion approaches and score-level fusion approaches. In this study, the score-level approach was preferred. For the audio path, a sliding window is applied to the speech signal. With this window, audio files are processed continuously and emotions are defined. A similar method was applied in the visual path. [4]
+There are two approximations to fusion that are feature level and score level. In this study, score level approach has preferred. A sliding window has applied to the speech signal for the audio path. With this window, audio files are processed continuously, and emotions are defined. A similar method was applied in the visual path [4]. 
 
-To achieve a single prediction result in the fusion section, Egils et al. made a value of 6 points corresponding to the accuracy they had previously classified from audio and visual. The highest of these possibilities represents the necessary emotional state, the label. Thus, the decision level algorithm is combined. [6]
+To achieve a single prediction result in the fusion section, Egils et al. made a value of 6 points corresponding to the accuracy they had previously classified from audio and visual. The highest of these possibilities represents the necessary emotional state, the label. Thus, the decision level algorithm is combined [6].  
 
-Zeng et al. proposed to employ a Multi-stream Fused Hidden Markov Models (MFHMM) to implement model-level fusion. MFHMM combines bimodal information from audio and visual streams in terms of the maximum entropy principle and the maximum mutual information criterion. [7] 
+Zeng et al. proposed to use a Multi-stream Fused Hidden Markov Models (MFHMM) to applied model level fusion. The Multi-stream Fused Hidden Markov Models (MFHMM) has pieced together bi-modal knowledge from visual-audio flow in terms of the greatest mutual information criterion and entropy principle [7].  
 
-Lin et al. emotion recognition for audio and visual streams are employed an error weighted semi-coupled Hidden Markov Models (HMM). Tripled Hidden Markov Models (THMM) is adopted to perform audio-visual emotion recognition. [8]
+Lin et al. proposed emotion recognition for audio and visual flows are used an error weighted semicoupled  HMM. Tripled Hidden Markov Models (THMM) is accepted to audio-visual emotional recognition [8].   
 
 
 6.Model Training
 ---
 
-The probability distribution of the outputs of the fusion part is the input to the model. The model is trained according to these data and provides a classification of the video by emotional states. The techniques used in the articles are described are that below.
+The outputs of the fusion are given as an inputs to the model that is trained according to these data and provides a classification of the video by emotional states. The techniques used in the articles are described are that below.  
 
-The probability distribution of the outputs of the ELM fusion is the input to the SVM for M. S. Hossain and G. Muhammad's proposed system. They tried two kernels for SVM that are Radial Basis Function (RBF) and Polynomial. The RBF kernel has performed better in the experiments. RBF the optimization parameter of the SVM was set to 1 and the kernel parameter was 1.5. [2]
+The outputs of the ELM is the input to the Support Vector Machine (SVM) for M. S. Hossain and G. Muhammad's proposed system. They tried two kernels for Support Vector Machine (SVM) that are Radial Basis Function (RBF) and Polynomial. Radial Basis Function (RBF) has accomplished good in the testing [2].  
 
-Carl Busso and Zhigang et al. used a support vector machine classifier (SVC) with 2nd order polynomial kernel functions. Result of this SVC for emotion recognition, seen that SVC better than statistical classifiers. Then used the leave-one-out cross-validation for the resampling method. [3]
+Carl Busso and Zhigang et al. used SVC (Support Vector Machine) with polynomial kernel functions (2nd order) for hyper parameters. Result of this SVC (Support Vector Machine) for emotion recognition, seen that SVC (Support Vector Machine) better than statistical classifiers. Then used the LOOCV (Leave-One-Out Cross-Validation) for the resampling method [3].
 
 7.Experiment Results
 ---
-In this paper, 5 articles were examined. [2][3][4][6][7] Algorithms, preprocessing methods, feature extraction and fusion part, used in audio-visual emotion recognition system are explained in the above sections. In this section, the accuracy rates obtained from those examined articles are shown.
+In this paper, 5 articles were examined. [2][3][4][6][7] Algorithms, preprocessing methods, feature extraction and fusion part, used in audio-visual emotional recognition system are explained in the upstairs sections. In this section, the accuracy rates obtained from those examined articles are shown.  
 
 | Reference Number |                                  Method                                 |       Database      | Accuracy(%) |
 |:----------------:|:-----------------------------------------------------------------------:|:-------------------:|:-----------:|
@@ -145,7 +143,7 @@ In this paper, 5 articles were examined. [2][3][4][6][7] Algorithms, preprocessi
 8.Conclusion
 ---
 
-In this literature review, more than 8 articles have been reviewed and summarized in the sections above. Over the last years, researchers have proposed a diversity of methods for audio-visual emotional recognition. While distinguishing human emotions remains a challenging task, error rates have dropped significantly by the reason of progress in deep learning.
+In this literature review, more than 8 articles have been reviewed and summarized in the sections above. In recent years, investigators have recommend a diversity of methods for audio-visual emotional recognition. While distinguishing human emotions leavings a challenging task, with the developments in the field of deep learning, error rates have decreased notably. 
 
 References
 ---
