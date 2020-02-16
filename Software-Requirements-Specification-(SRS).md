@@ -49,22 +49,22 @@ FIGURE VI - Admin Use Case
 ====
 1.1 Purpose
 ---
-The purpose of this System Requirement Specification (SRS) document is explaining the system which is called audio-visual emotional recognition. This system goal to provide recognition of emotions from an image, speech, and video. 
+Aim of this document is explaining the system which is called audio-visual emotional recognition. This system goal to provide recognition of emotions from an image, speech, and video. 
 
 ![Emotion Recognition Diagram](https://i.hizliresim.com/zGZbJg.png)
 FIGURE I - Project Overview
 
 
-This document includes detailed information about the requirements of the project. It also identifies the function and non-functional requirements with a use case diagram. All in all, this document is used for how users or admin interact with the system and understand how the mechanism works without any problems.
+The requirements of the project are detailed below. Also identifies the function and non-functional requirements with a use case diagram. All in all, this document is used for how users or admin interact with the system and understand how the mechanism works without any problems. 
 
 1.2 Scope of Project
 ---
 
-Modern day security systems rely heavily on bio-informatics, like as speech, fingerprint, facial images and so on. Besides, determination of a user’s emotional state with facial and voice analysis plays a fundamental part in human-machine interaction (HMI) systems, since it employs non-verbal cues to estimate the user’s emotional state.
+Modern day security systems rely heavily on bio-informatics, like as speech, fingerprint, facial images and so on. Besides, determination of a user’s emotional state with facial and voice analysis plays a fundamental part in human-machine interaction (HMI) systems, since it employs non-verbal cues to estimate the user’s emotional state. 
 
-This software system will be perform emotion recognition from audio, video and audio-visual video. With the easy-to-use user-interface of the system, the user can either record instant video/real time or upload an existing video to the system and perform emotion recognition. This system allows big corporate companies to measure customer satisfaction and perform the necessary analysis. There must be an admin in the background that manages the system. The admin has job descriptions that are separate from the user. Section 3.2 is described in detail.
+This software system will be perform emotion recognition from audio, video and audio-visual video. With the easy-to-use user-interface of the system, the user can either record instant video/real time or upload an existing video to the system and perform emotion recognition. This system allows big corporate companies to measure customer satisfaction and perform the necessary analysis. There must be an admin in the background that manages the system. The admin has job descriptions that are separate from the user. Section 3.2 is described in detail. 
 
-There are two actors in the system which are user and admin. First actor is user that can upload or record content also can add information of contents and finally, system gives emotional result of this content. On the other actor, is admin that has responsible the system and what performs maintenance the system and view all contents. Detailed information is described in 3.2 Functional Requirements.
+There are two actors in the system which are user and admin. First actor is user that can upload or record content also can add information of contents and finally, system gives emotional result of this content. On the other actor, is admin that has responsible the system and what performs maintenance the system and view all contents. Detailed information is described in 3.2 Functional Requirements. 
 
 1.3 Glossary
 ---
@@ -76,8 +76,8 @@ There are two actors in the system which are user and admin. First actor is user
 | User     | Person who wants to know the situation of emeotion        |
 |    Mp4    | A file format created by the Moving Picture Experts Group (MPEG) as a multimedia container format designed to store audio-visual data  [2]  |
 |    Waw     | A file format for speech  |
-|  Jpeg      | Joint Photographic Experts Group. It’s a standard image format for containing lossy and compressed image data. [3]|
-|   Png  | Portable Graphics Format. It is the most frequently used uncompressed raster image format on the internet.        [4]|
+|  Jpeg      | Joint Photographic Experts Group. It’s a standard image format for having compressed image data[3]. |
+|   Png  | Portable Graphics Format. It is store uncompressed image format [4]. |
 |  Usb      |  Universal Serial Bus |
 |   Content     | Image-Speech-Video |
 
@@ -89,7 +89,7 @@ There are two actors in the system which are user and admin. First actor is user
 
 1.5 Overview of the Document
 ---
-The rest of this document is organized as follows: Section 2 explains the description of the project and properties for users who use the system and read the document. The constraints and risks of this system are mentioned. Section 3 is mainly written for developers of this system and describes in technical terms the details of the requirements of this system.  The functions used by the user in order to use the project software and the tasks of these functions are described.
+The continiue to this document is ordered as follows: chapter 2 describe the definiton of the properties of project for users who use the system and read the document. The constraints and risks of this system are explained detaily. Chapter 3 is mostly written for project's developers  and describes in technical terms the details of the requirements of this system. Also, functions used by the user to use the project software and the properties of these functions are explained detaily.
 
 ***
 
@@ -100,23 +100,23 @@ The rest of this document is organized as follows: Section 2 explains the descri
 ---
 An emotion recognition system can detect the emotion condition of a person either from his image or speech information. In this scope, an audio-visual emotion recognition system requires to evaluate the emotion of a person from his speech and image information together. 
 
-The software described in this SRS will be used to detect people's emotions. This project can be used in several areas that like to measure customer satisfaction in a marketing platform, help advertisers to sell products more effectively.
+The software described in this SRS will be used to detect people's emotions. This project can be used in several areas that like to measure customer satisfaction in a marketing platform, help advertisers to sell products more effectively. 
 
 ### 2.1.1 Development Methodology
 
-While developing the project, we have decided to use Scrum which is an agile software development methodology. Scrum; is one of the project management methodologies and it is used to manage complex software processes. In performing this management, it split the whole and follows a method based on repetition. It provides that the target is achieved through regular feedback and planning. It has a structure that is flexible for needs and open to innovations. Communication and teamwork are very important. [5]
+While developing the project, we have decided to use Scrum. Scrum is an agile software development methodology. It is one of the project management methodologies and it is used to manage complex software processes. In performing this management, it split the whole and follows a method based on repetition. It provides that the target is achieved through regular feedback and planning. It has a structure that is flexible for needs and open to innovations. Communication and teamwork are very important [5].
 
 The one most advantage of scrum is that reviewing each sprint before moving to another that testing is conducted throughout the process, so permits teams to change the scope of the project at whatever point. 
 
 2.2 User Characteristics
 ---
 
-The person who will use this software must have basic computer knowledge. The user must read the user manual and apply it.
+The person who will use this software must have basic computer knowledge. The user must read the user manual and apply it. .
 
 2.3 Constraints
 ---
 
-Video, audio and image files must be in a specific format. The video format must be mp4, the audio format must be waw and image format must be png or jpeg. Video and audio files must have a maximum duration of 10 seconds. Image files must have at least 640x480 formats.
+Video, audio and image files must be in a specific format. The video format must be mp4, the audio format must be waw and image format must be png or jpeg. Video and audio files must have a maximum duration of 10 seconds. Image files must have at least 640x480 formats. 
 
 2.4 Risks
 ---
@@ -188,7 +188,7 @@ Figure II shows profile management use case diagram. When user and admin first e
 #### Initial Step by Step Description:
 1. Users and admin must login the system.
    1. If the username and password is invalid that should re-login.
-2. Admin and user can exit from the system.
+2. Users and admin can exit from the system.
 
 ### 3.2.2 User Use Case
 
@@ -253,7 +253,7 @@ The admin is authorized to intervene in the system. Figure IV is admin use case 
 The minimum system requirements for the computer to be used are as follows:
 * Processors: Intel® Core™ i3 processor or Amd Phenom X4
 * Disk space: 1 GB
-* Operating systems: Windows 7 or later, macOS, and Linux
+* Operating systems: Linux, macOS, and Windows 7 or later 
 * Python versions: 3.6.X or higher
 * Included development tools: Anaconda
 * Compatible tools: Microsoft Visual Studio, PyCharm, Spyder or VSCode
