@@ -194,6 +194,7 @@ Figure II shows profile management use case diagram. When user and admin first e
 * Upload Content
 * Get Result
 * Content Information
+* Add
 * Show
 
 #### Diagram:
