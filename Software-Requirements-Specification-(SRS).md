@@ -116,15 +116,14 @@ The person who will use this software must have basic computer knowledge. The us
 2.3 Constraints
 ---
 
-Video, audio and image files must be in a specific format. The video format must be mp4, the audio format must be waw and image format must be png or jpeg. Video and audio files must have a maximum duration of 10 seconds. Image files must have at least 640x480 formats. 
+Video and audio files must be in a specific format. The video format must be mp4, the audio format must be waw. Video and audio files must have a maximum duration of 10 seconds.
 
 2.4 Risks
 ---
 For the software to run stable, the inputs must provide certain conditions. These conditions are listed below:
 * Video quality,
-* Instant video capture quality,
 * No shadow in video files,
-* No background noises in image, speech and video file,
+* No background noises in speech and video file,
 * Face should be visible,
 * No hoarse voice.
 
@@ -143,15 +142,14 @@ This part explained in 3.2 Functional Requirements.
 ### 3.1.2 User Interfaces
 
 Our software will be able to work actively on all platforms with python 3.6 installed. What the user can do in the interface is listed below:
-* Can shoot videos,
 * Can externally add files,
-* Optionally, contact information can be specified,
-* Optionally, can comment on the emotion of the video.
+* Should be, contact information can be specified,
+* Should be comment on the emotion of the video.
 
 Unlike the user, the administrator will be able to make the features listed below.
 * Test and train the system,
 * Can comment on files uploaded by the user,
-* Will be able to access the information uploaded by the user,
+* Will be able to access and edit the information uploaded by the user,
 * Can data statistics in uploaded files (female, male, age range, country, natio).
 
 
@@ -193,33 +191,23 @@ Figure II shows profile management use case diagram. When user and admin first e
 ### 3.2.2 User Use Case
 
 #### Use Case:
-* Record Content
 * Upload Content
 * Get Result
 * Content Information
 * Show
-* Add
-* Edit
-* Delete
 
 #### Diagram:
 ![image](https://i.hizliresim.com/r0za01.png)
 FIGURE III - User Use Case
 
 #### Brief Description:
-In user diagram (Figure III) defines what type of action the user can perform on the system. User is able to use the following function: Record Content, Upload Content, Get Result, also Show, Edit, Add and Delete in Content Informations.
+In user diagram (Figure III) defines what type of action the user can perform on the system. User is able to use the following function: Upload Content, Get Result, also Show in Content Informations and see all uploaded content in the system.
 
 #### Initial Step by Step Description:
-1. If user selects Record Content, asks the user what kind of video/image/sound file to save.
-   1. If user selects video, the system will be activate camera and microphone.
-   2. If user selects image, the system will be activate just camera.
-   3. If user selects sound, the system will be activate just microphone.
 
-After file type is selected, the system will start recording.
-
-2. If user selects Upload Content, the system will wait for you to upload files from your computer. Also, it accepts some format (mp4, png/jpeg, waw).
-3. After user have uploaded or recorded content, optionally can enter, view, delete or edit content's information.
-4. Get Result; after user have uploaded or recorded content, the system will give you the result as an emotion.
+1. User selects Upload Content, the system will wait for you to upload files from your computer. Also, it accepts some format (mp4, waw).
+2. After user have uploaded content, should enter, view, content's information.
+3. Get Result; after user have uploaded or recorded content, the system will give you the result as an emotion.
 
 
 ### 3.2.3 Admin Use Case
@@ -242,7 +230,7 @@ FIGURE IV - Admin Use Case
 #### Brief Description:
 The admin is authorized to intervene in the system. Figure IV is admin use case diagram that explains admin's privileges.
 #### Initial Step by Step Description:
-1. Admin can see all uploaded or recorded content in the system.
+1. Admin can see all uploaded content in the system.
 2. Admin can train or test the system using these contents.
 3. Admin can analyze data statistics in content. (E.g. Female/Male ratio, age range)
 4. Admin can view content and edited, deleted and added content's information.
@@ -264,7 +252,7 @@ The minimum system requirements for the computer to be used are as follows:
 
 ### 3.4.1 Reliability
 
-System reliability will improve as long as the video's image/sound quality is good and the person's face is clearly visible. Since the size and type of the file to be uploaded is limited, no system crashes will be allowed.
+System reliability will improve as long as the video's sound quality is good and the person's face is clearly visible. Since the size and type of the file to be uploaded is limited, no system crashes will be allowed.
 
 ### 3.4.2 Availability
 
