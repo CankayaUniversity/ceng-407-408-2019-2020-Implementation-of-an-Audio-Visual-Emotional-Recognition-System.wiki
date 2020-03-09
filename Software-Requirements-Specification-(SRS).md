@@ -202,12 +202,12 @@ Figure II shows profile management use case diagram. When user and admin first e
 FIGURE III - User Use Case
 
 #### Brief Description:
-In user diagram (Figure III) defines what type of action the user can perform on the system. User is able to use the following function: Upload Content, Get Result, also Show in Content Informations and see all uploaded content in the system.
+In user diagram (Figure III) defines what type of action the user can perform on the system. User is able to use the following function: Upload Content, Get Result, also Add and Show in Content Informations and see all uploaded content in the system.
 
 #### Initial Step by Step Description:
 
 1. User selects Upload Content, the system will wait for you to upload files from your computer. Also, it accepts some format (mp4, waw).
-2. After user have uploaded content, should enter, view, content's information.
+2. After user have uploaded content, should enter, add and view, content's information.
 3. Get Result; after user have uploaded or recorded content, the system will give you the result as an emotion.
 
 
