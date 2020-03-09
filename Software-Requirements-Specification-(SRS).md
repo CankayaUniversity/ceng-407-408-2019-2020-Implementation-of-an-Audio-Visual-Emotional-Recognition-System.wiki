@@ -79,7 +79,7 @@ There are two actors in the system which are user and admin. First actor is user
 |  Jpeg      | Joint Photographic Experts Group. It’s a standard image format for having compressed image data[3]. |
 |   Png  | Portable Graphics Format. It is store uncompressed image format [4]. |
 |  Usb      |  Universal Serial Bus |
-|   Content     | Image-Speech-Video |
+|   Content     |Speech-Video |
 
 
 1.4 References
@@ -177,7 +177,7 @@ There is an internet connection is required to run this software.
 * Exit
 
 #### Diagram:
-![Profile Management Use Case](https://i.hizliresim.com/2OdoRj.png)
+![Profile Management Use Case](https://i.hizliresim.com/WSbkjc.png)
 FIGURE II - Profile Management Use Case
 
 #### Brief Description:
@@ -198,7 +198,7 @@ Figure II shows profile management use case diagram. When user and admin first e
 * Show
 
 #### Diagram:
-![image](https://i.hizliresim.com/r0za01.png)
+![image](https://i.hizliresim.com/oZSoO0.png)
 FIGURE III - User Use Case
 
 #### Brief Description:
@@ -225,7 +225,7 @@ In user diagram (Figure III) defines what type of action the user can perform on
 * Delete
 
 #### Diagram:
-![Admin Use Case](https://i.hizliresim.com/XbGrQ3.png)
+![Admin Use Case](https://i.hizliresim.com/ZbKRmz.png)
 FIGURE IV - Admin Use Case
 
 #### Brief Description:
