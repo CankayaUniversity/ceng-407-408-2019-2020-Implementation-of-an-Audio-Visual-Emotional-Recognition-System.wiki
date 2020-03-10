@@ -141,7 +141,7 @@ Figure II - Project Work Plan
 Figure III - Class Diagram
 
 * ### Activity Diagram
-![Register/login Activity Diagram](https://i.hizliresim.com/LvqYOo.png)
+![Register/login Activity Diagram](https://i.hizliresim.com/D2hUFX.png)
 Figure IV - Register and Login Activity Diagram
 ![User Activity Diagram](https://i.hizliresim.com/cYwcZr.png)
 Figure V - User Activity Diagram 
