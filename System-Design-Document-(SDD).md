@@ -143,9 +143,9 @@ Figure III - Class Diagram
 * ### Activity Diagram
 ![Register/login Activity Diagram](https://i.hizliresim.com/LvqYOo.png)
 Figure IV - Register and Login Activity Diagram
-![User Activity Diagram](https://i.hizliresim.com/gtvq5P.png)
+![User Activity Diagram](https://i.hizliresim.com/cYwcZr.png)
 Figure V - User Activity Diagram 
-![Admin Activity Diagram](https://i.hizliresim.com/ZPt5p6.png)
+![Admin Activity Diagram](https://i.hizliresim.com/Mw47ud.png)
 Figure VI - Admin Activity Diagram 
 
 * ### Database Diagram
