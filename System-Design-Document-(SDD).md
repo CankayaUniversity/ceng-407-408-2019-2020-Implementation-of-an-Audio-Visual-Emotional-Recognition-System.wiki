@@ -130,7 +130,7 @@ The one most advantage of scrum is that reviewing each sprint before moving to a
 
 In Gantt chart shown in Figure II, represents working phases and durations of our senior project. By using Gannt chart we divided our tasks into small pieces and we visualize flow of our project.
 
-![Project Plan](https://i.hizliresim.com/6Dzl2k.jpg)
+![Project Plan](https://i.hizliresim.com/sjavTf.png)
 
 Figure II - Project Work Plan
 
