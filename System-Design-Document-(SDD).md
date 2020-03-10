@@ -150,7 +150,7 @@ Figure VI - Admin Activity Diagram
 
 * ### Database Diagram
 
-![image](https://i.hizliresim.com/r0G25V.png)
+![image](https://i.hizliresim.com/AzCCSS.png)
 
 Figure VII - Database Diagram
 
