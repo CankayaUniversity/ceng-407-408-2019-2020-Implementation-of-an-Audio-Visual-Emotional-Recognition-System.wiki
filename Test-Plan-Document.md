@@ -17,14 +17,18 @@ Table of Contents
        1. [Sub features to be tested]()
            1. [Sign Up Button (GUI.SG)]()     
            1. [Login Button (GUI.LG)]()
-       1. [Test Cases]
+       1. [Test Cases]()
    1. [Admin Mode]()
        1. [Sub features to be tested]()
            1. [Upload Content Button (AD.CNT.BT) ]()     
            1. [Get Emotion Visual Button (AD.EV.BT)]()
            1. [Get Emotion Visual Button (AD.EV.BT)]()
+           1. [Get Emotion Visual Button (AD.EV.BT)]()
+           1. [Get Emotion Visual Button (AD.EV.BT)]()
+           1. [Get Emotion Visual Button (AD.EV.BT)]()
+           1. [Get Emotion Visual Button (AD.EV.BT)]()
        1. [Test Cases]
    1. [User Mode]()
-       1. [Test Cases]
+       1. [Test Cases]()
     
 ***
