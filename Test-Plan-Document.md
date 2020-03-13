@@ -156,7 +156,8 @@ Here list all the related test cases for this feature;
 |U.SHW.BT|   |High| Select Show content button. After selection, content' content shows in screen. |
 |U.ADD.BT|   |High| Select Add Content Information button. After selection, content information add in the system.|
 
-# Detailed Test Cases
+# 6. Detailed Test Cases
+## 6.1 GUI.SG
 | TC ID | GUI.SG |
 |:-:|--|
 |Purpose||
@@ -167,8 +168,8 @@ Here list all the related test cases for this feature;
 |Setup||
 |Procedure||
 |Cleanup||
-
-| TC ID | GUI.SG |
+## 6.2 GUI.LG
+| TC ID | GUI.LG |
 |:-:|--|
 |Purpose||
 |Requirements||
@@ -178,7 +179,8 @@ Here list all the related test cases for this feature;
 |Setup||
 |Procedure||
 |Cleanup||
-| TC ID | GUI.SG |
+## 6.3  AD.CNT.BT
+| TC ID | AD.CNT.BT |
 |:-:|--|
 |Purpose||
 |Requirements||
@@ -188,7 +190,8 @@ Here list all the related test cases for this feature;
 |Setup||
 |Procedure||
 |Cleanup||
-| TC ID | GUI.SG |
+## 6.4 AD.EV.BT
+| TC ID | AD.EV.BT |
 |:-:|--|
 |Purpose||
 |Requirements||
@@ -198,8 +201,237 @@ Here list all the related test cases for this feature;
 |Setup||
 |Procedure||
 |Cleanup||
-
-
+## 6.4 AD.EF.BT
+| TC ID | AD.EF.BT |
+|:-:|--|
+|Purpose||
+|Requirements||
+|Priority||
+|Estimated Time Needed||
+|Dependency||
+|Setup||
+|Procedure||
+|Cleanup||
+## 6.5 AD.EA.BT 
+| TC ID | AD.EA.BT|
+|:-:|--|
+|Purpose||
+|Requirements||
+|Priority||
+|Estimated Time Needed||
+|Dependency||
+|Setup||
+|Procedure||
+|Cleanup||
+## 6.6 AD.LST.BT
+| TC ID | AD.LST.BT |
+|:-:|--|
+|Purpose||
+|Requirements||
+|Priority||
+|Estimated Time Needed||
+|Dependency||
+|Setup||
+|Procedure||
+|Cleanup||
+## 6.7 AD.SHW.BT
+| TC ID | AD.SHW.BT|
+|:-:|--|
+|Purpose||
+|Requirements||
+|Priority||
+|Estimated Time Needed||
+|Dependency||
+|Setup||
+|Procedure||
+|Cleanup||
+## 6.8 AD.ADD.BT
+| TC ID | AD.ADD.BT |
+|:-:|--|
+|Purpose||
+|Requirements||
+|Priority||
+|Estimated Time Needed||
+|Dependency||
+|Setup||
+|Procedure||
+|Cleanup||
+## 6.9 AD.EDT.BT
+| TC ID | AD.EDT.BT |
+|:-:|--|
+|Purpose||
+|Requirements||
+|Priority||
+|Estimated Time Needed||
+|Dependency||
+|Setup||
+|Procedure||
+|Cleanup||
+## 6.10 AD.DEL.BT
+| TC ID | AD.DEL.BT|
+|:-:|--|
+|Purpose||
+|Requirements||
+|Priority||
+|Estimated Time Needed||
+|Dependency||
+|Setup||
+|Procedure||
+|Cleanup||
+## 6.11 AD.LSTUS.BT
+| TC ID | AD.LSTUS.BT |
+|:-:|--|
+|Purpose||
+|Requirements||
+|Priority||
+|Estimated Time Needed||
+|Dependency||
+|Setup||
+|Procedure||
+|Cleanup||
+## 6.12 AD.SHWUS.BT
+| TC ID | AD.SHWUS.BT |
+|:-:|--|
+|Purpose||
+|Requirements||
+|Priority||
+|Estimated Time Needed||
+|Dependency||
+|Setup||
+|Procedure||
+|Cleanup||
+## 6.13 AD.ADDUS.BT
+| TC ID | AD.ADDUS.BT |
+|:-:|--|
+|Purpose||
+|Requirements||
+|Priority||
+|Estimated Time Needed||
+|Dependency||
+|Setup||
+|Procedure||
+|Cleanup||
+## 6.14 AD.EDTUS.BT
+| TC ID | AD.EDTUS.BT |
+|:-:|--|
+|Purpose||
+|Requirements||
+|Priority||
+|Estimated Time Needed||
+|Dependency||
+|Setup||
+|Procedure||
+|Cleanup||
+## 6.15 AD.DELUS.BT
+| TC ID | AD.DELUS.BT |
+|:-:|--|
+|Purpose||
+|Requirements||
+|Priority||
+|Estimated Time Needed||
+|Dependency||
+|Setup||
+|Procedure||
+|Cleanup||
+## 6.16 AD.SYSTR.BT
+| TC ID | AD.SYSTR.BT |
+|:-:|--|
+|Purpose||
+|Requirements||
+|Priority||
+|Estimated Time Needed||
+|Dependency||
+|Setup||
+|Procedure||
+|Cleanup||
+## 6.17 AD.ANLZ.BT
+| TC ID | AD.ANLZ.BT |
+|:-:|--|
+|Purpose||
+|Requirements||
+|Priority||
+|Estimated Time Needed||
+|Dependency||
+|Setup||
+|Procedure||
+|Cleanup||
+## 6.18 U.CNT.BT
+| TC ID | U.CNT.BT |
+|:-:|--|
+|Purpose||
+|Requirements||
+|Priority||
+|Estimated Time Needed||
+|Dependency||
+|Setup||
+|Procedure||
+|Cleanup||
+## 6.19 U.EV.BT
+| TC ID | U.EV.BT |
+|:-:|--|
+|Purpose||
+|Requirements||
+|Priority||
+|Estimated Time Needed||
+|Dependency||
+|Setup||
+|Procedure||
+|Cleanup||
+## 6.20 U.EF.BT
+| TC ID | U.EF.BT |
+|:-:|--|
+|Purpose||
+|Requirements||
+|Priority||
+|Estimated Time Needed||
+|Dependency||
+|Setup||
+|Procedure||
+|Cleanup||
+## 6.21 U.EA.BT
+| TC ID | U.EA.BT |
+|:-:|--|
+|Purpose||
+|Requirements||
+|Priority||
+|Estimated Time Needed||
+|Dependency||
+|Setup||
+|Procedure||
+|Cleanup||
+## 6.22 U.LST.BT
+| TC ID | U.LST.BT |
+|:-:|--|
+|Purpose||
+|Requirements||
+|Priority||
+|Estimated Time Needed||
+|Dependency||
+|Setup||
+|Procedure||
+|Cleanup||
+## 6.23 U.SHW.BT
+| TC ID | U.SHW.BT |
+|:-:|--|
+|Purpose||
+|Requirements||
+|Priority||
+|Estimated Time Needed||
+|Dependency||
+|Setup||
+|Procedure||
+|Cleanup||
+## 6.24 U.ADD.BT
+| TC ID | U.ADD.BT |
+|:-:|--|
+|Purpose||
+|Requirements||
+|Priority||
+|Estimated Time Needed||
+|Dependency||
+|Setup||
+|Procedure||
+|Cleanup||
 
 
 
