@@ -157,7 +157,47 @@ Here list all the related test cases for this feature;
 |U.ADD.BT|   |High| Select Add Content Information button. After selection, content information add in the system.|
 
 # Detailed Test Cases
+| TC ID | GUI.SG |
+|:-:|--|
+|Purpose||
+|Requirements||
+|Priority||
+|Estimated Time Needed||
+|Dependency||
+|Setup||
+|Procedure||
+|Cleanup||
 
+| TC ID | GUI.SG |
+|:-:|--|
+|Purpose||
+|Requirements||
+|Priority||
+|Estimated Time Needed||
+|Dependency||
+|Setup||
+|Procedure||
+|Cleanup||
+| TC ID | GUI.SG |
+|:-:|--|
+|Purpose||
+|Requirements||
+|Priority||
+|Estimated Time Needed||
+|Dependency||
+|Setup||
+|Procedure||
+|Cleanup||
+| TC ID | GUI.SG |
+|:-:|--|
+|Purpose||
+|Requirements||
+|Priority||
+|Estimated Time Needed||
+|Dependency||
+|Setup||
+|Procedure||
+|Cleanup||
 
 
 
