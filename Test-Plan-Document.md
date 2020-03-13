@@ -31,6 +31,11 @@ We have two modes in our system which is admin mode and user mode. These modes a
 ## 3. Scope
 This document provides a brief explanation about what will be our test cases and when we are testing and how testing our system. 
 ## 4. Terminology
+| Acronym | Definition |
+|:----:|----------|
+|   GUI   |Graphical User Interface|
+|   AM    | Admin Mode |
+| UM | User Mode|
 
 # 1. Features to be tested
 This section lists and gives a brief description of all the major features to be tested.  For each major feature there will be a Test Design Specification added at the end of this document. 
@@ -61,7 +66,10 @@ All users (include admin) have to sign up to the system. After selecting “Sign
 All users (include admin) have to login to the system Selecting "Login" button, login interface will be shown.
 
 ## Test Cases
-Here list all the related test cases for this feature;
+| TC ID | Requirements | Priority | Scenario Description |
+|:----:|----------|----------|----------|
+|GUI.SG|   |High| Select Sign Up button. After selection registered in system.|
+|GUI.LG|   |High| Select log in button. After selection log in to the system.|
 
 ## Admin Mode
 ### Sub features to be tested
@@ -85,7 +93,7 @@ Admin can edit the information of the content.
 Admin can delete the information of the content.
 * **List All User Button (AD.LSTUS.BT):** 
 The admin who wants to see the all users in the system, should click the "List All Users" button. Admin can see all of their information after listing all the users. 
-* **Show Users Button (AD.SHWUS.BT):** 
+* **Show Users Information Button (AD.SHWUS.BT):** 
 Admin can see the information of the user.
 * **Add User Information Button (AD.ADDUS.BT):**
 Admin can add the information of the user. 
@@ -100,22 +108,53 @@ Admin can analyze the system at any time.
 
 ## Test Cases
 Here list all the related test cases for this feature;
+| TC ID | Requirements | Priority | Scenario Description |
+|:----:|----------|----------|----------|
+|AD.CNT.BT|   |High| Select Upload Content button. After selection uploaded content in system.|
+|AD.EV.BT|   |High| Select Get Emotion Visual button. After selection, system give the emotion state according to visual algortihm.|
+|AD.EF.BT|   |High| Select Get Emotion Fusion button. After selection, system give the emotion state according to fusion algorithm.|
+|AD.EA.BT|   |High| Select Get Emotion Audio button. After, system give the emotion state according to audio algorithm.|
+|AD.LST.BT|   |High| Select List all content button. After selection, all contents list in screen.|
+|AD.SHW.BT|   |High| Select Show content button. After selection, content' content shows in screen. |
+|AD.ADD.BT|   |High| Select Add Content Information button. After selection, content information add in the system.|
+|AD.EDT.BT|   |High| Select Edit Content Information button. After selection, content information edit in the system.|
+|AD.DEL.BT|   |High| Select Delete Content Information button. After selection, content information delete in the system.|
+|AD.LSTUS.BT|   |High| Select List all user button. After selection, all users list in screen.|
+|AD.SHWUS.BT|   |High| Select Show users Information button.After selection, user informations show in the system.|
+|AD.ADDUS.BT|   |High| Select Add User Information button. After selection, user information add in the system.|
+|AD.EDTUS.BT|   |High| Select Edit User Information button. After selection, user information edit in the system.|
+|AD.DELUS.BT|   |High| Select Delete User Information button. After selection, user information delete in the system.|
+|AD.SYSTR.BT|   |High| Select System Train button. After selection, System train start with new data.|
+|AD.ANLZ.BT|   |High| Select System Analysis button. After selection, system analsis shows in the screen from using users information.|
 
 ## User Mode
 ### Sub features to be tested
 * **Upload Content Button (U.CNT.BT):**
 After uploading the content to the content loading area in the main interface, all users (include admin) must click the "Upload" button. 
-* **Get Emotion Button (U.E.BT):**
-All users (include admin) who wants to analyze the emotional state of the uploaded content has to click on the "Get Result" button.
+* **Get Emotion Visual Button (U.EV.BT):**
+The user who wants to learn the emotional state of the uploaded content (only video, not audio) has to click on the "Get Result Visual" button. 
+* **Get Emotion Fusion Button (U.EF.BT):**
+The user who wants to learn the emotional state of the uploaded content (video with audio) has to click on the "Get Result Fusion" button. 
+* **Get Emotion Audio Button (U.EA.BT):**
+The user who wants to learn the emotional state of the uploaded content (only audio) has to click on the "Get Result Audio" button. 
 * **List All Content Button (U.LST.BT):**
-The admin who wants to see the content he has uploaded should click the "List All Contents" button. Admin can see all of their contents after listing all the contents.
+The user who wants to see the content he has uploaded should click the "List All Contents" button. Admin can see all of their contents after listing all the contents.
 * **Show Content Button (U.SHW.BT):**
-Admin can see the information of the content. 
+The user can see the information of the content. 
 * **Add Content Information Button (U.ADD.BT):**
-Admin can add the information of the content. 
+The user can add the information of the content. 
 
 ## Test Cases
 Here list all the related test cases for this feature;
+| TC ID | Requirements | Priority | Scenario Description |
+|:----:|----------|----------|----------|
+|U.CNT.BT|   |High| Select Upload Content button. After selection uploaded content in system.|
+|U.EV.BT|   |High| Select Get Emotion Visual button. After selection, system give the emotion state according to visual algortihm.|
+|U.EF.BT|   |High| Select Get Emotion Fusion button. After selection, system give the emotion state according to fusion algorithm.|
+|U.EA.BT|   |High| Select Get Emotion Audio button. After, system give the emotion state according to audio algorithm.|
+|U.LST.BT|   |High| Select List all content button. After selection, all contents list in screen.|
+|U.SHW.BT|   |High| Select Show content button. After selection, content' content shows in screen. |
+|U.ADD.BT|   |High| Select Add Content Information button. After selection, content information add in the system.|
 
 # Detailed Test Cases
 
