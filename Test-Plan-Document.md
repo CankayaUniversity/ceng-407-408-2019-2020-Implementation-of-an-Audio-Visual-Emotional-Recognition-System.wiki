@@ -26,6 +26,12 @@ Table of Contents
 ***
 # 1. Introduction
 ## 1. Version Control
+| Version No| Description of Changes | Date |
+|:----:|----------|-----------|
+|   1.0  |First Version|February 3, 2020 |
+|   1.1    | Second Version | March 10, 2020    |
+
+
 ## 2. Overview 
 We have two modes in our system which is admin mode and user mode. These modes and all interfaces that before mentioned in SRS and SDD Document will be tested. 
 ## 3. Scope
@@ -160,280 +166,279 @@ Here list all the related test cases for this feature;
 ## 6.1 GUI.SG
 | TC ID | GUI.SG |
 |:-:|--|
-|Purpose||
-|Requirements||
-|Priority||
-|Estimated Time Needed||
-|Dependency||
-|Setup||
+|Purpose|Register to the system.|
+|Requirements|-|
+|Priority|H|
+|Estimated Time Needed|2 min|
+|Dependency|Run the application|
+|Setup| Sign in to the system.|
 |Procedure||
-|Cleanup||
+|Cleanup|Close page|
 ## 6.2 GUI.LG
 | TC ID | GUI.LG |
 |:-:|--|
-|Purpose||
-|Requirements||
-|Priority||
-|Estimated Time Needed||
-|Dependency||
-|Setup||
+|Purpose|Sign in to the system|
+|Requirements|6.1|
+|Priority|H|
+|Estimated Time Needed|2 min|
+|Dependency|User or admin should registered in the system.|
+|Setup| Sign in to system.|
 |Procedure||
-|Cleanup||
+|Cleanup|Close page|
 ## 6.3  AD.CNT.BT
 | TC ID | AD.CNT.BT |
 |:-:|--|
-|Purpose||
-|Requirements||
-|Priority||
-|Estimated Time Needed||
-|Dependency||
-|Setup||
+|Purpose|Adding new content|
+|Requirements|6.1-6.2|
+|Priority|H|
+|Estimated Time Needed|2 min|
+|Dependency|Admin should sign in the system.|
+|Setup|Uploaded content|
 |Procedure||
-|Cleanup||
+|Cleanup|Close page|
 ## 6.4 AD.EV.BT
 | TC ID | AD.EV.BT |
 |:-:|--|
-|Purpose||
-|Requirements||
-|Priority||
-|Estimated Time Needed||
-|Dependency||
-|Setup||
+|Purpose|Estimate to emotion for visual data|
+|Requirements|6.1-6.2|
+|Priority|M|
+|Estimated Time Needed|5 min|
+|Dependency|Admin should sign in the system.|
+|Setup|Estimated emotion for visual data|
 |Procedure||
-|Cleanup||
+|Cleanup|Close Page|
 ## 6.4 AD.EF.BT
 | TC ID | AD.EF.BT |
 |:-:|--|
-|Purpose||
-|Requirements||
-|Priority||
-|Estimated Time Needed||
-|Dependency||
-|Setup||
+|Purpose|Estimate to emotion for fusion data|
+|Requirements|6.1-6.2|
+|Priority|M|
+|Estimated Time Needed|5 min|
+|Dependency|Admin should sign in the system.|
+|Setup|Estimated emotion for fusion data|
 |Procedure||
-|Cleanup||
+|Cleanup|Close Page|
 ## 6.5 AD.EA.BT 
 | TC ID | AD.EA.BT|
 |:-:|--|
-|Purpose||
-|Requirements||
-|Priority||
-|Estimated Time Needed||
-|Dependency||
-|Setup||
+|Purpose|Estimate to emotion for audio data|
+|Requirements|6.1-6.2|
+|Priority|M|
+|Estimated Time Needed|5 min|
+|Dependency|Admin should sign in the system.|
+|Setup|Estimated emotion for audio data|
 |Procedure||
-|Cleanup||
+|Cleanup|Close Page|
 ## 6.6 AD.LST.BT
 | TC ID | AD.LST.BT |
 |:-:|--|
-|Purpose||
-|Requirements||
-|Priority||
-|Estimated Time Needed||
-|Dependency||
-|Setup||
+|Purpose|List all contents|
+|Requirements|6.1-6.2|
+|Priority|L|
+|Estimated Time Needed|2 min|
+|Dependency|Admin should sign in the system.|
+|Setup|Listed all contents|
 |Procedure||
-|Cleanup||
+|Cleanup|Close page|
 ## 6.7 AD.SHW.BT
 | TC ID | AD.SHW.BT|
 |:-:|--|
-|Purpose||
-|Requirements||
-|Priority||
-|Estimated Time Needed||
-|Dependency||
-|Setup||
+|Purpose|Showing content' content|
+|Requirements|6.1-6.2|
+|Priority|M|
+|Estimated Time Needed|2 min|
+|Dependency|Admin should sign in the system.|
+|Setup| Show content' content|
 |Procedure||
-|Cleanup||
+|Cleanup|Close Page|
 ## 6.8 AD.ADD.BT
 | TC ID | AD.ADD.BT |
 |:-:|--|
-|Purpose||
-|Requirements||
-|Priority||
-|Estimated Time Needed||
-|Dependency||
-|Setup||
+|Purpose|Adding Content Information|
+|Requirements|6.1-6.2|
+|Priority|L|
+|Estimated Time Needed|1 min|
+|Dependency|Admin should sign in the system.|
+|Setup|Added content information|
 |Procedure||
-|Cleanup||
+|Cleanup|Close Page|
 ## 6.9 AD.EDT.BT
 | TC ID | AD.EDT.BT |
 |:-:|--|
-|Purpose||
-|Requirements||
-|Priority||
-|Estimated Time Needed||
-|Dependency||
-|Setup||
+|Purpose|Editing Content Information|
+|Requirements|6.1-6.2|
+|Priority| L|
+|Estimated Time Needed|1 min|
+|Dependency|Admin should sign in the system.|
+|Setup|Edited Content Information|
 |Procedure||
-|Cleanup||
+|Cleanup|Close Page|
 ## 6.10 AD.DEL.BT
 | TC ID | AD.DEL.BT|
 |:-:|--|
-|Purpose||
-|Requirements||
-|Priority||
+|Purpose|Deleting Content Information|
+|Requirements|6.1-6.2|
+|Priority|L|
 |Estimated Time Needed||
-|Dependency||
-|Setup||
+|Dependency|Admin should sign in the system.|
+|Setup|Deleted Content Information|
 |Procedure||
-|Cleanup||
+|Cleanup| Close Page|
 ## 6.11 AD.LSTUS.BT
 | TC ID | AD.LSTUS.BT |
 |:-:|--|
-|Purpose||
-|Requirements||
-|Priority||
-|Estimated Time Needed||
-|Dependency||
-|Setup||
+|Purpose|List all users|
+|Requirements|6.1-6.2|
+|Priority|L|
+|Estimated Time Needed|2 min|
+|Dependency|Admin should sign in the system.|
+|Setup|Listed all users|
 |Procedure||
-|Cleanup||
+|Cleanup|Close Page|
 ## 6.12 AD.SHWUS.BT
 | TC ID | AD.SHWUS.BT |
 |:-:|--|
-|Purpose||
-|Requirements||
-|Priority||
-|Estimated Time Needed||
-|Dependency||
-|Setup||
+|Purpose|Show user's information|
+|Requirements|6.1-6.2|
+|Priority|L|
+|Estimated Time Needed|1 min|
+|Dependency|Admin should sign in the system.|
+|Setup|Listed all information for selected user.|
 |Procedure||
-|Cleanup||
+|Cleanup|Close Page|
 ## 6.13 AD.ADDUS.BT
 | TC ID | AD.ADDUS.BT |
 |:-:|--|
-|Purpose||
-|Requirements||
-|Priority||
-|Estimated Time Needed||
-|Dependency||
-|Setup||
+|Purpose|Adding user informations|
+|Requirements|6.1-6.2|
+|Priority|M|
+|Estimated Time Needed|1 min|
+|Dependency|Admin should sign in the system.|
+|Setup|Adding to defining information for user|
 |Procedure||
-|Cleanup||
+|Cleanup|Close Page|
 ## 6.14 AD.EDTUS.BT
 | TC ID | AD.EDTUS.BT |
 |:-:|--|
-|Purpose||
-|Requirements||
-|Priority||
-|Estimated Time Needed||
-|Dependency||
-|Setup||
+|Purpose|Editing user informations|
+|Requirements|6.1-6.2|
+|Priority|M|
+|Estimated Time Needed|1 min|
+|Dependency|Admin should sign in the system.|
+|Setup|Editing to defining information for user|
 |Procedure||
-|Cleanup||
+|Cleanup|Close Page|
 ## 6.15 AD.DELUS.BT
 | TC ID | AD.DELUS.BT |
 |:-:|--|
-|Purpose||
-|Requirements||
-|Priority||
-|Estimated Time Needed||
-|Dependency||
-|Setup||
+|Purpose|Deleting user' information|
+|Requirements|6.1-6.2|
+|Priority|M|
+|Estimated Time Needed|1 min|
+|Dependency|Admin should sign in the system.|
+|Setup|Delete any information for user' information|
 |Procedure||
-|Cleanup||
+|Cleanup|Close page|
 ## 6.16 AD.SYSTR.BT
 | TC ID | AD.SYSTR.BT |
 |:-:|--|
-|Purpose||
-|Requirements||
-|Priority||
-|Estimated Time Needed||
-|Dependency||
-|Setup||
+|Purpose|Training system|
+|Requirements|6.1-6.2|
+|Priority|H|
+|Estimated Time Needed| ? |
+|Dependency|New data|
+|Setup|Trained System with new data|
 |Procedure||
-|Cleanup||
+|Cleanup|Close page|
 ## 6.17 AD.ANLZ.BT
 | TC ID | AD.ANLZ.BT |
 |:-:|--|
-|Purpose||
-|Requirements||
-|Priority||
-|Estimated Time Needed||
-|Dependency||
-|Setup||
+|Purpose|Analyzing System|
+|Requirements|6.1-6.2|
+|Priority|H|
+|Estimated Time Needed|5 min|
+|Dependency|-|
+|Setup|Analyzed all user/content information|
 |Procedure||
-|Cleanup||
+|Cleanup|Close page|
 ## 6.18 U.CNT.BT
 | TC ID | U.CNT.BT |
 |:-:|--|
-|Purpose||
-|Requirements||
-|Priority||
-|Estimated Time Needed||
-|Dependency||
-|Setup||
+|Purpose|Uploading Content|
+|Requirements|6.1-6.2|
+|Priority|H|
+|Estimated Time Needed|2 min|
+|Dependency|User should login to the system and uploading properly content type |
+|Setup|Uploaded content|
 |Procedure||
-|Cleanup||
+|Cleanup|Close page|
 ## 6.19 U.EV.BT
 | TC ID | U.EV.BT |
 |:-:|--|
-|Purpose||
-|Requirements||
-|Priority||
-|Estimated Time Needed||
-|Dependency||
-|Setup||
+|Purpose|Estimate to emotion for visual data|
+|Requirements|6.1-6.2|
+|Priority|M|
+|Estimated Time Needed|5 min|
+|Dependency|User should sign in the system.|
+|Setup|Estimated emotion for visual data|
 |Procedure||
-|Cleanup||
-## 6.20 U.EF.BT
+|Cleanup|Close Page|
+## 6.4 U.EF.BT
 | TC ID | U.EF.BT |
 |:-:|--|
-|Purpose||
-|Requirements||
-|Priority||
-|Estimated Time Needed||
-|Dependency||
-|Setup||
+|Purpose|Estimate to emotion for fusion data|
+|Requirements|6.1-6.2|
+|Priority|M|
+|Estimated Time Needed|5 min|
+|Dependency|User should sign in the system.|
+|Setup|Estimated emotion for fusion data|
 |Procedure||
-|Cleanup||
-## 6.21 U.EA.BT
-| TC ID | U.EA.BT |
+|Cleanup|Close Page|
+## 6.5 U.EA.BT 
+| TC ID | U.EA.BT|
 |:-:|--|
-|Purpose||
-|Requirements||
-|Priority||
-|Estimated Time Needed||
-|Dependency||
-|Setup||
+|Purpose|Estimate to emotion for audio data|
+|Requirements|6.1-6.2|
+|Priority|M|
+|Estimated Time Needed|5 min|
+|Dependency|User should sign in the system.|
+|Setup|Estimated emotion for audio data|
 |Procedure||
-|Cleanup||
+|Cleanup|Close Page|
+
 ## 6.22 U.LST.BT
 | TC ID | U.LST.BT |
 |:-:|--|
-|Purpose||
-|Requirements||
-|Priority||
-|Estimated Time Needed||
-|Dependency||
-|Setup||
+|Purpose|List all contents|
+|Requirements|6.1-6.2|
+|Priority|L|
+|Estimated Time Needed|2 min|
+|Dependency|User should sign in the system.|
+|Setup|Listed all contents|
 |Procedure||
-|Cleanup||
-## 6.23 U.SHW.BT
-| TC ID | U.SHW.BT |
+|Cleanup|Close page|
+## 6.7 U.SHW.BT
+| TC ID | U.SHW.BT|
 |:-:|--|
-|Purpose||
-|Requirements||
-|Priority||
-|Estimated Time Needed||
-|Dependency||
-|Setup||
+|Purpose|Showing content' content|
+|Requirements|6.1-6.2|
+|Priority|M|
+|Estimated Time Needed|2 min|
+|Dependency|User should sign in the system.|
+|Setup| Show content' content|
 |Procedure||
-|Cleanup||
-## 6.24 U.ADD.BT
+|Cleanup|Close Page|
+## 6.8 U.ADD.BT
 | TC ID | U.ADD.BT |
 |:-:|--|
-|Purpose||
-|Requirements||
-|Priority||
-|Estimated Time Needed||
-|Dependency||
-|Setup||
+|Purpose|Adding Content Information|
+|Requirements|6.1-6.2|
+|Priority|L|
+|Estimated Time Needed|1 min|
+|Dependency|User should sign in the system.|
+|Setup|Added content information|
 |Procedure||
-|Cleanup||
-
-
+|Cleanup|Close Page|
 
 
 
