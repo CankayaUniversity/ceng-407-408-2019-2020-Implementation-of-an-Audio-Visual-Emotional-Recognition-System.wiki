@@ -193,7 +193,7 @@ Here list all the related test cases for this feature;
 |Dependency|Admin should sign in the system.|
 |Setup|Uploaded content|
 |Cleanup|Close page|
-## 6.4 AD.EV.BT
+## 6.5 AD.EV.BT
 | TC ID | AD.EV.BT |
 |:-:|--|
 |Purpose|Estimate to emotion for visual data|
@@ -203,7 +203,7 @@ Here list all the related test cases for this feature;
 |Dependency|Admin should sign in the system.|
 |Setup|Estimated emotion for visual data|
 |Cleanup|Close Page|
-## 6.4 AD.EF.BT
+## 6.6 AD.EF.BT
 | TC ID | AD.EF.BT |
 |:-:|--|
 |Purpose|Estimate to emotion for fusion data|
@@ -213,7 +213,7 @@ Here list all the related test cases for this feature;
 |Dependency|Admin should sign in the system.|
 |Setup|Estimated emotion for fusion data|
 |Cleanup|Close Page|
-## 6.5 AD.EA.BT 
+## 6.7 AD.EA.BT 
 | TC ID | AD.EA.BT|
 |:-:|--|
 |Purpose|Estimate to emotion for audio data|
@@ -223,7 +223,7 @@ Here list all the related test cases for this feature;
 |Dependency|Admin should sign in the system.|
 |Setup|Estimated emotion for audio data|
 |Cleanup|Close Page|
-## 6.6 AD.LST.BT
+## 6.8 AD.LST.BT
 | TC ID | AD.LST.BT |
 |:-:|--|
 |Purpose|List all contents|
@@ -233,7 +233,7 @@ Here list all the related test cases for this feature;
 |Dependency|Admin should sign in the system.|
 |Setup|Listed all contents|
 |Cleanup|Close page|
-## 6.7 AD.SHW.BT
+## 6.9 AD.SHW.BT
 | TC ID | AD.SHW.BT|
 |:-:|--|
 |Purpose|Showing content' content|
@@ -243,7 +243,7 @@ Here list all the related test cases for this feature;
 |Dependency|Admin should sign in the system.|
 |Setup| Show content' content|
 |Cleanup|Close Page|
-## 6.8 AD.ADD.BT
+## 6.10 AD.ADD.BT
 | TC ID | AD.ADD.BT |
 |:-:|--|
 |Purpose|Adding Content Information|
@@ -253,7 +253,7 @@ Here list all the related test cases for this feature;
 |Dependency|Admin should sign in the system.|
 |Setup|Added content information|
 |Cleanup|Close Page|
-## 6.9 AD.EDT.BT
+## 6.11 AD.EDT.BT
 | TC ID | AD.EDT.BT |
 |:-:|--|
 |Purpose|Editing Content Information|
@@ -263,7 +263,7 @@ Here list all the related test cases for this feature;
 |Dependency|Admin should sign in the system.|
 |Setup|Edited Content Information|
 |Cleanup|Close Page|
-## 6.10 AD.DEL.BT
+## 6.12 AD.DEL.BT
 | TC ID | AD.DEL.BT|
 |:-:|--|
 |Purpose|Deleting Content Information|
@@ -273,7 +273,7 @@ Here list all the related test cases for this feature;
 |Dependency|Admin should sign in the system.|
 |Setup|Deleted Content Information|
 |Cleanup| Close Page|
-## 6.11 AD.LSTUS.BT
+## 6.13 AD.LSTUS.BT
 | TC ID | AD.LSTUS.BT |
 |:-:|--|
 |Purpose|List all users|
@@ -283,7 +283,7 @@ Here list all the related test cases for this feature;
 |Dependency|Admin should sign in the system.|
 |Setup|Listed all users|
 |Cleanup|Close Page|
-## 6.12 AD.SHWUS.BT
+## 6.14 AD.SHWUS.BT
 | TC ID | AD.SHWUS.BT |
 |:-:|--|
 |Purpose|Show user's information|
@@ -293,7 +293,7 @@ Here list all the related test cases for this feature;
 |Dependency|Admin should sign in the system.|
 |Setup|Listed all information for selected user.|
 |Cleanup|Close Page|
-## 6.13 AD.ADDUS.BT
+## 6.15 AD.ADDUS.BT
 | TC ID | AD.ADDUS.BT |
 |:-:|--|
 |Purpose|Adding user informations|
@@ -303,7 +303,7 @@ Here list all the related test cases for this feature;
 |Dependency|Admin should sign in the system.|
 |Setup|Adding to defining information for user|
 |Cleanup|Close Page|
-## 6.14 AD.EDTUS.BT
+## 6.16 AD.EDTUS.BT
 | TC ID | AD.EDTUS.BT |
 |:-:|--|
 |Purpose|Editing user informations|
@@ -313,7 +313,7 @@ Here list all the related test cases for this feature;
 |Dependency|Admin should sign in the system.|
 |Setup|Editing to defining information for user|
 |Cleanup|Close Page|
-## 6.15 AD.DELUS.BT
+## 6.17 AD.DELUS.BT
 | TC ID | AD.DELUS.BT |
 |:-:|--|
 |Purpose|Deleting user' information|
@@ -323,7 +323,7 @@ Here list all the related test cases for this feature;
 |Dependency|Admin should sign in the system.|
 |Setup|Delete any information for user' information|
 |Cleanup|Close page|
-## 6.16 AD.SYSTR.BT
+## 6.18 AD.SYSTR.BT
 | TC ID | AD.SYSTR.BT |
 |:-:|--|
 |Purpose|Training system|
@@ -333,7 +333,7 @@ Here list all the related test cases for this feature;
 |Dependency|New data|
 |Setup|Trained System with new data|
 |Cleanup|Close page|
-## 6.17 AD.ANLZ.BT
+## 6.19 AD.ANLZ.BT
 | TC ID | AD.ANLZ.BT |
 |:-:|--|
 |Purpose|Analyzing System|
@@ -343,7 +343,7 @@ Here list all the related test cases for this feature;
 |Dependency|-|
 |Setup|Analyzed all user/content information|
 |Cleanup|Close page|
-## 6.18 U.CNT.BT
+## 6.20 U.CNT.BT
 | TC ID | U.CNT.BT |
 |:-:|--|
 |Purpose|Uploading Content|
@@ -353,7 +353,7 @@ Here list all the related test cases for this feature;
 |Dependency|User should login to the system and uploading properly content type |
 |Setup|Uploaded content|
 |Cleanup|Close page|
-## 6.19 U.EV.BT
+## 6.21 U.EV.BT
 | TC ID | U.EV.BT |
 |:-:|--|
 |Purpose|Estimate to emotion for visual data|
@@ -363,7 +363,7 @@ Here list all the related test cases for this feature;
 |Dependency|User should sign in the system.|
 |Setup|Estimated emotion for visual data|
 |Cleanup|Close Page|
-## 6.4 U.EF.BT
+## 6.22 U.EF.BT
 | TC ID | U.EF.BT |
 |:-:|--|
 |Purpose|Estimate to emotion for fusion data|
@@ -373,7 +373,7 @@ Here list all the related test cases for this feature;
 |Dependency|User should sign in the system.|
 |Setup|Estimated emotion for fusion data|
 |Cleanup|Close Page|
-## 6.5 U.EA.BT 
+## 6.23 U.EA.BT 
 | TC ID | U.EA.BT|
 |:-:|--|
 |Purpose|Estimate to emotion for audio data|
@@ -384,7 +384,7 @@ Here list all the related test cases for this feature;
 |Setup|Estimated emotion for audio data|
 |Cleanup|Close Page|
 
-## 6.22 U.LST.BT
+## 6.24 U.LST.BT
 | TC ID | U.LST.BT |
 |:-:|--|
 |Purpose|List all contents|
@@ -394,7 +394,7 @@ Here list all the related test cases for this feature;
 |Dependency|User should sign in the system.|
 |Setup|Listed all contents|
 |Cleanup|Close page|
-## 6.7 U.SHW.BT
+## 6.25 U.SHW.BT
 | TC ID | U.SHW.BT|
 |:-:|--|
 |Purpose|Showing content' content|
@@ -404,7 +404,7 @@ Here list all the related test cases for this feature;
 |Dependency|User should sign in the system.|
 |Setup| Show content' content|
 |Cleanup|Close Page|
-## 6.8 U.ADD.BT
+## 6.26 U.ADD.BT
 | TC ID | U.ADD.BT |
 |:-:|--|
 |Purpose|Adding Content Information|
