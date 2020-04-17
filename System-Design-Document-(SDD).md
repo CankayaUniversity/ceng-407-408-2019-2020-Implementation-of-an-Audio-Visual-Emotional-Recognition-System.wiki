@@ -83,7 +83,7 @@ A software program will be designed and developed for an Audio-Visual Emotional 
 |   SDD   |Software Design Document      |
 |   Admin    | Person who manage the system         |
 | User     | Person who wants to know the situation of emeotion        |
-|   Content     | Image-Speech-Video |
+|   Content     | Speech-Video |
 
 
 
