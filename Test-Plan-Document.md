@@ -172,7 +172,6 @@ Here list all the related test cases for this feature;
 |Estimated Time Needed|2 min|
 |Dependency|Run the application|
 |Setup| Sign in to the system.|
-|Procedure||
 |Cleanup|Close page|
 ## 6.2 GUI.LG
 | TC ID | GUI.LG |
@@ -183,7 +182,6 @@ Here list all the related test cases for this feature;
 |Estimated Time Needed|2 min|
 |Dependency|User or admin should registered in the system.|
 |Setup| Sign in to system.|
-|Procedure||
 |Cleanup|Close page|
 ## 6.3  AD.CNT.BT
 | TC ID | AD.CNT.BT |
@@ -194,7 +192,6 @@ Here list all the related test cases for this feature;
 |Estimated Time Needed|2 min|
 |Dependency|Admin should sign in the system.|
 |Setup|Uploaded content|
-|Procedure||
 |Cleanup|Close page|
 ## 6.4 AD.EV.BT
 | TC ID | AD.EV.BT |
@@ -205,7 +202,6 @@ Here list all the related test cases for this feature;
 |Estimated Time Needed|5 min|
 |Dependency|Admin should sign in the system.|
 |Setup|Estimated emotion for visual data|
-|Procedure||
 |Cleanup|Close Page|
 ## 6.4 AD.EF.BT
 | TC ID | AD.EF.BT |
@@ -216,7 +212,6 @@ Here list all the related test cases for this feature;
 |Estimated Time Needed|5 min|
 |Dependency|Admin should sign in the system.|
 |Setup|Estimated emotion for fusion data|
-|Procedure||
 |Cleanup|Close Page|
 ## 6.5 AD.EA.BT 
 | TC ID | AD.EA.BT|
@@ -227,7 +222,6 @@ Here list all the related test cases for this feature;
 |Estimated Time Needed|5 min|
 |Dependency|Admin should sign in the system.|
 |Setup|Estimated emotion for audio data|
-|Procedure||
 |Cleanup|Close Page|
 ## 6.6 AD.LST.BT
 | TC ID | AD.LST.BT |
@@ -238,7 +232,6 @@ Here list all the related test cases for this feature;
 |Estimated Time Needed|2 min|
 |Dependency|Admin should sign in the system.|
 |Setup|Listed all contents|
-|Procedure||
 |Cleanup|Close page|
 ## 6.7 AD.SHW.BT
 | TC ID | AD.SHW.BT|
@@ -249,7 +242,6 @@ Here list all the related test cases for this feature;
 |Estimated Time Needed|2 min|
 |Dependency|Admin should sign in the system.|
 |Setup| Show content' content|
-|Procedure||
 |Cleanup|Close Page|
 ## 6.8 AD.ADD.BT
 | TC ID | AD.ADD.BT |
@@ -260,7 +252,6 @@ Here list all the related test cases for this feature;
 |Estimated Time Needed|1 min|
 |Dependency|Admin should sign in the system.|
 |Setup|Added content information|
-|Procedure||
 |Cleanup|Close Page|
 ## 6.9 AD.EDT.BT
 | TC ID | AD.EDT.BT |
@@ -271,7 +262,6 @@ Here list all the related test cases for this feature;
 |Estimated Time Needed|1 min|
 |Dependency|Admin should sign in the system.|
 |Setup|Edited Content Information|
-|Procedure||
 |Cleanup|Close Page|
 ## 6.10 AD.DEL.BT
 | TC ID | AD.DEL.BT|
@@ -282,7 +272,6 @@ Here list all the related test cases for this feature;
 |Estimated Time Needed||
 |Dependency|Admin should sign in the system.|
 |Setup|Deleted Content Information|
-|Procedure||
 |Cleanup| Close Page|
 ## 6.11 AD.LSTUS.BT
 | TC ID | AD.LSTUS.BT |
@@ -293,7 +282,6 @@ Here list all the related test cases for this feature;
 |Estimated Time Needed|2 min|
 |Dependency|Admin should sign in the system.|
 |Setup|Listed all users|
-|Procedure||
 |Cleanup|Close Page|
 ## 6.12 AD.SHWUS.BT
 | TC ID | AD.SHWUS.BT |
@@ -304,7 +292,6 @@ Here list all the related test cases for this feature;
 |Estimated Time Needed|1 min|
 |Dependency|Admin should sign in the system.|
 |Setup|Listed all information for selected user.|
-|Procedure||
 |Cleanup|Close Page|
 ## 6.13 AD.ADDUS.BT
 | TC ID | AD.ADDUS.BT |
@@ -315,7 +302,6 @@ Here list all the related test cases for this feature;
 |Estimated Time Needed|1 min|
 |Dependency|Admin should sign in the system.|
 |Setup|Adding to defining information for user|
-|Procedure||
 |Cleanup|Close Page|
 ## 6.14 AD.EDTUS.BT
 | TC ID | AD.EDTUS.BT |
@@ -326,7 +312,6 @@ Here list all the related test cases for this feature;
 |Estimated Time Needed|1 min|
 |Dependency|Admin should sign in the system.|
 |Setup|Editing to defining information for user|
-|Procedure||
 |Cleanup|Close Page|
 ## 6.15 AD.DELUS.BT
 | TC ID | AD.DELUS.BT |
@@ -337,7 +322,6 @@ Here list all the related test cases for this feature;
 |Estimated Time Needed|1 min|
 |Dependency|Admin should sign in the system.|
 |Setup|Delete any information for user' information|
-|Procedure||
 |Cleanup|Close page|
 ## 6.16 AD.SYSTR.BT
 | TC ID | AD.SYSTR.BT |
@@ -348,7 +332,6 @@ Here list all the related test cases for this feature;
 |Estimated Time Needed| ? |
 |Dependency|New data|
 |Setup|Trained System with new data|
-|Procedure||
 |Cleanup|Close page|
 ## 6.17 AD.ANLZ.BT
 | TC ID | AD.ANLZ.BT |
@@ -359,7 +342,6 @@ Here list all the related test cases for this feature;
 |Estimated Time Needed|5 min|
 |Dependency|-|
 |Setup|Analyzed all user/content information|
-|Procedure||
 |Cleanup|Close page|
 ## 6.18 U.CNT.BT
 | TC ID | U.CNT.BT |
@@ -370,7 +352,6 @@ Here list all the related test cases for this feature;
 |Estimated Time Needed|2 min|
 |Dependency|User should login to the system and uploading properly content type |
 |Setup|Uploaded content|
-|Procedure||
 |Cleanup|Close page|
 ## 6.19 U.EV.BT
 | TC ID | U.EV.BT |
@@ -381,7 +362,6 @@ Here list all the related test cases for this feature;
 |Estimated Time Needed|5 min|
 |Dependency|User should sign in the system.|
 |Setup|Estimated emotion for visual data|
-|Procedure||
 |Cleanup|Close Page|
 ## 6.4 U.EF.BT
 | TC ID | U.EF.BT |
@@ -392,7 +372,6 @@ Here list all the related test cases for this feature;
 |Estimated Time Needed|5 min|
 |Dependency|User should sign in the system.|
 |Setup|Estimated emotion for fusion data|
-|Procedure||
 |Cleanup|Close Page|
 ## 6.5 U.EA.BT 
 | TC ID | U.EA.BT|
@@ -403,7 +382,6 @@ Here list all the related test cases for this feature;
 |Estimated Time Needed|5 min|
 |Dependency|User should sign in the system.|
 |Setup|Estimated emotion for audio data|
-|Procedure||
 |Cleanup|Close Page|
 
 ## 6.22 U.LST.BT
@@ -415,7 +393,6 @@ Here list all the related test cases for this feature;
 |Estimated Time Needed|2 min|
 |Dependency|User should sign in the system.|
 |Setup|Listed all contents|
-|Procedure||
 |Cleanup|Close page|
 ## 6.7 U.SHW.BT
 | TC ID | U.SHW.BT|
@@ -426,7 +403,6 @@ Here list all the related test cases for this feature;
 |Estimated Time Needed|2 min|
 |Dependency|User should sign in the system.|
 |Setup| Show content' content|
-|Procedure||
 |Cleanup|Close Page|
 ## 6.8 U.ADD.BT
 | TC ID | U.ADD.BT |
@@ -437,7 +413,6 @@ Here list all the related test cases for this feature;
 |Estimated Time Needed|1 min|
 |Dependency|User should sign in the system.|
 |Setup|Added content information|
-|Procedure||
 |Cleanup|Close Page|
 
 
