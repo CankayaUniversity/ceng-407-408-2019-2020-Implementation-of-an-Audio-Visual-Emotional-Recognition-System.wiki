@@ -43,7 +43,7 @@ This document provides a brief explanation about what will be our test cases and
 |   AM    | Admin Mode |
 | UM | User Mode|
 
-# 1. Features to be tested
+# 2. Features to be tested
 This section lists and gives a brief description of all the major features to be tested.  For each major feature there will be a Test Design Specification added at the end of this document. 
 ## 1. Graphical User Interface
 Basically contains, all buttons, loading and viewing content place that features will make it easier for people to use the application. 
