@@ -145,13 +145,13 @@ The user can add the information of the content.
 Here list all the related test cases for this feature;
 | TC ID | Requirements | Priority | Scenario Description |
 |:----:|----------|----------|----------|
-|U.CNT.BT|   |High| Select Upload Content button. After selection uploaded content in system.|
-|U.EV.BT|   |High| Select Get Emotion Visual button. After selection, system give the emotion state according to visual algortihm.|
-|U.EF.BT|   |High| Select Get Emotion Fusion button. After selection, system give the emotion state according to fusion algorithm.|
-|U.EA.BT|   |High| Select Get Emotion Audio button. After, system give the emotion state according to audio algorithm.|
-|U.LST.BT|   |High| Select List all content button. After selection, all contents list in screen.|
-|U.SHW.BT|   |High| Select Show content button. After selection, content' content shows in screen. |
-|U.ADD.BT|   |High| Select Add Content Information button. After selection, content information add in the system.|
+|U.CNT.BT| 6.1-6.2  |High| Select Upload Content button. After selection uploaded content in system.|
+|U.EV.BT| 6.1-6.2   |High| Select Get Emotion Visual button. After selection, system give the emotion state according to visual algortihm.|
+|U.EF.BT| 6.1-6.2  |High| Select Get Emotion Fusion button. After selection, system give the emotion state according to fusion algorithm.|
+|U.EA.BT| 6.1-6.2  |High| Select Get Emotion Audio button. After, system give the emotion state according to audio algorithm.|
+|U.LST.BT| 6.1-6.2  |High| Select List all content button. After selection, all contents list in screen.|
+|U.SHW.BT| 6.1-6.2  |High| Select Show content button. After selection, content' content shows in screen. |
+|U.ADD.BT| 6.1-6.2  |High| Select Add Content Information button. After selection, content information add in the system.|
 
 # 6. Detailed Test Cases
 ## 6.1 GUI.SG
