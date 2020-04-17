@@ -144,7 +144,7 @@ The user can add the information of the content.
 ## Test Cases
 Here list all the related test cases for this feature;
 | TC ID | Requirements | Priority | Scenario Description |
-|:----:|----------|----------|----------|
+|:----:|:----------:|----------|----------|
 |U.CNT.BT| 6.1-6.2  |High| Select Upload Content button. After selection uploaded content in system.|
 |U.EV.BT| 6.1-6.2   |High| Select Get Emotion Visual button. After selection, system give the emotion state according to visual algortihm.|
 |U.EF.BT| 6.1-6.2  |High| Select Get Emotion Fusion button. After selection, system give the emotion state according to fusion algorithm.|
