@@ -13,7 +13,7 @@ Table of Contents
    1. [Exit Criteria](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Implementation-of-an-Audio-Visual-Emotional-Recognition-System/wiki/Test-Plan-Document#31-exit-criteria)
 4. [References](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Implementation-of-an-Audio-Visual-Emotional-Recognition-System/wiki/Test-Plan-Document#4-references)
 5. [Test Design Specification](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Implementation-of-an-Audio-Visual-Emotional-Recognition-System/wiki/Test-Plan-Document#5-test-design-specification)
-6. [Detailed Test Cases]()
+6. [Detailed Test Cases](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Implementation-of-an-Audio-Visual-Emotional-Recognition-System/wiki/Test-Plan-Document#6-detailed-test-cases)
 ***
 # 1. Introduction
 ## 1. Version Control
