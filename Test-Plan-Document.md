@@ -64,7 +64,7 @@ All users (include admin) have to login to the system Selecting "Login" button, 
 
 ## Test Cases
 | TC ID | Priority | Scenario Description |
-|:----:|----------|----------|
+|:----:|:----------:|----------|
 |GUI.SG| High| Select Sign Up button. After selection registered in system.|
 |GUI.LG| High| Select log in button. After selection log in to the system.|
 
@@ -106,23 +106,23 @@ Admin can analyze the system at any time.
 ## Test Cases
 Here list all the related test cases for this feature;
 | TC ID | Requirements | Priority | Scenario Description |
-|:----:|----------|----------|----------|
-|AD.CNT.BT|   |High| Select Upload Content button. After selection uploaded content in system.|
-|AD.EV.BT|   |High| Select Get Emotion Visual button. After selection, system give the emotion state according to visual algortihm.|
-|AD.EF.BT|   |High| Select Get Emotion Fusion button. After selection, system give the emotion state according to fusion algorithm.|
-|AD.EA.BT|   |High| Select Get Emotion Audio button. After, system give the emotion state according to audio algorithm.|
-|AD.LST.BT|   |High| Select List all content button. After selection, all contents list in screen.|
-|AD.SHW.BT|   |High| Select Show content button. After selection, content' content shows in screen. |
-|AD.ADD.BT|   |High| Select Add Content Information button. After selection, content information add in the system.|
-|AD.EDT.BT|   |High| Select Edit Content Information button. After selection, content information edit in the system.|
-|AD.DEL.BT|   |High| Select Delete Content Information button. After selection, content information delete in the system.|
-|AD.LSTUS.BT|   |High| Select List all user button. After selection, all users list in screen.|
-|AD.SHWUS.BT|   |High| Select Show users Information button.After selection, user informations show in the system.|
-|AD.ADDUS.BT|   |High| Select Add User Information button. After selection, user information add in the system.|
-|AD.EDTUS.BT|   |High| Select Edit User Information button. After selection, user information edit in the system.|
-|AD.DELUS.BT|   |High| Select Delete User Information button. After selection, user information delete in the system.|
-|AD.SYSTR.BT|   |High| Select System Train button. After selection, System train start with new data.|
-|AD.ANLZ.BT|   |High| Select System Analysis button. After selection, system analsis shows in the screen from using users information.|
+|:----:|:----------:|----------|----------|
+|AD.CNT.BT| 6.1-6.2  |High| Select Upload Content button. After selection uploaded content in system.|
+|AD.EV.BT| 6.1-6.2  |High| Select Get Emotion Visual button. After selection, system give the emotion state according to visual algortihm.|
+|AD.EF.BT| 6.1-6.2  |High| Select Get Emotion Fusion button. After selection, system give the emotion state according to fusion algorithm.|
+|AD.EA.BT| 6.1-6.2  |High| Select Get Emotion Audio button. After, system give the emotion state according to audio algorithm.|
+|AD.LST.BT| 6.1-6.2  |High| Select List all content button. After selection, all contents list in screen.|
+|AD.SHW.BT| 6.1-6.2  |High| Select Show content button. After selection, content' content shows in screen. |
+|AD.ADD.BT| 6.1-6.2  |High| Select Add Content Information button. After selection, content information add in the system.|
+|AD.EDT.BT| 6.1-6.2  |High| Select Edit Content Information button. After selection, content information edit in the system.|
+|AD.DEL.BT| 6.1-6.2  |High| Select Delete Content Information button. After selection, content information delete in the system.|
+|AD.LSTUS.BT| 6.1-6.2  |High| Select List all user button. After selection, all users list in screen.|
+|AD.SHWUS.BT| 6.1-6.2  |High| Select Show users Information button.After selection, user informations show in the system.|
+|AD.ADDUS.BT| 6.1-6.2  |High| Select Add User Information button. After selection, user information add in the system.|
+|AD.EDTUS.BT| 6.1-6.2  |High| Select Edit User Information button. After selection, user information edit in the system.|
+|AD.DELUS.BT| 6.1-6.2  |High| Select Delete User Information button. After selection, user information delete in the system.|
+|AD.SYSTR.BT| 6.1-6.2  |High| Select System Train button. After selection, System train start with new data.|
+|AD.ANLZ.BT| 6.1-6.2  |High| Select System Analysis button. After selection, system analsis shows in the screen from using users information.|
 
 ## User Mode
 ### Sub features to be tested
