@@ -63,10 +63,10 @@ All users (include admin) have to sign up to the system. After selecting “Sign
 All users (include admin) have to login to the system Selecting "Login" button, login interface will be shown.
 
 ## Test Cases
-| TC ID | Requirements | Priority | Scenario Description |
-|:----:|----------|----------|----------|
-|GUI.SG|   |High| Select Sign Up button. After selection registered in system.|
-|GUI.LG|   |High| Select log in button. After selection log in to the system.|
+| TC ID | Priority | Scenario Description |
+|:----:|----------|----------|
+|GUI.SG| High| Select Sign Up button. After selection registered in system.|
+|GUI.LG| High| Select log in button. After selection log in to the system.|
 
 ## Admin Mode
 ### Sub features to be tested
