@@ -17,3 +17,4 @@ Audio/Visual Emotional Recognition Wiki Page
 * [Project Poster](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Implementation-of-an-Audio-Visual-Emotional-Recognition-System/blob/master/documents/Project_Poster.pdf)
 * [Installation Guide](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Implementation-of-an-Audio-Visual-Emotional-Recognition-System/wiki/Installation-Guide)
 * [Demo Video](https://www.youtube.com/watch?v=4XFbMmusH4M)
+* [CENG 408 Project Presentation](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Implementation-of-an-Audio-Visual-Emotional-Recognition-System/blob/master/documents/CENG_408_Audio_Visual_Emotional_Recognition_Presentation.pdf)
